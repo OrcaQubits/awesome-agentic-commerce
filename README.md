@@ -733,6 +733,7 @@ An open-source x402 implementation with no backend, database, or protocol fee: p
 - [PipRail Docs](https://docs.piprail.com) - Chain coverage, the `exact` scheme, and gasless/keyless rails
 
 <br>
+- [IMBA Wallet Agent API & MCP](https://github.com/IMBAwallet/agent-mcp) - MIT-licensed MCP servers (`https://imbawallet.com/mcp/docs` keyless + `https://imbawallet.com/mcp/spend` Ed25519 prepaid) and OpenAPI 3.0.3 bridging USDT/TON/BTC into 3-D Secure virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ gift cards with zero crypto-withdrawal endpoints.
 
 ## Fiat Payment Rails
 
