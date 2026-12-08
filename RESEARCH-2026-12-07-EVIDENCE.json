@@ -1,0 +1,2339 @@
+{
+ "checked_on": "2026-12-07",
+ "repository_commit": "eeb1117040bc83b886f44c1a71ae53d388b2e7b9",
+ "note": "Direct requests were made from the maintainer machine; their timestamps are UTC and fall on 2026-12-08, which is the evening of 7 December in New York. Only GitHub hosts were reachable directly. Hashes identify returned bodies, not immutable upstream versions. Term checks locate evidence; they are not independent semantic validation. Fetch-tool records have no status code or hash because the tool returns a summary, sometimes of a stored copy; a \"not found\" string check through that tool is weaker than one made on raw text. A failed fetch does not establish a dead link.",
+ "sources": [
+  {
+   "id": "ucp_release_latest",
+   "url": "https://api.github.com/repos/Universal-Commerce-Protocol/ucp/releases/latest",
+   "checked_on": "2026-12-08T01:36:35Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://api.github.com/repos/Universal-Commerce-Protocol/ucp/releases/latest",
+   "sha256": "ad0591ff3742194d96798bb03277f099b06affcda878709168d9d6fc2378b2c7",
+   "bytes": 17271,
+   "observed": {
+    "tag_name": "v2026-08-25",
+    "published_at": "2026-08-25T13:53:03Z",
+    "prerelease": false,
+    "message": null
+   }
+  },
+  {
+   "id": "ucp_tags",
+   "url": "https://api.github.com/repos/Universal-Commerce-Protocol/ucp/tags?per_page=10",
+   "checked_on": "2026-12-08T01:36:36Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://api.github.com/repos/Universal-Commerce-Protocol/ucp/tags?per_page=10",
+   "sha256": "ffe7eafcc2c7d44a38cff51f7b6c5e5621890dd52deb897b65f4942dd327ec5c",
+   "bytes": 1885,
+   "observed": {
+    "names": [
+     "v2026-08-25",
+     "v2026-04-08",
+     "v2026-01-23",
+     "v2026-01-11"
+    ]
+   }
+  },
+  {
+   "id": "ucp_milestones",
+   "url": "https://api.github.com/repos/Universal-Commerce-Protocol/ucp/milestones?state=all&per_page=30",
+   "checked_on": "2026-12-08T01:36:36Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://api.github.com/repos/Universal-Commerce-Protocol/ucp/milestones?state=all&per_page=30",
+   "sha256": "0faf1f6c0a5ccfbb3327b4da848bc43a0c5fad284542cb3c53bc3241d45fc9f2",
+   "bytes": 7380,
+   "observed": [
+    {
+     "title": "2026-01-23",
+     "state": "closed",
+     "due_on": null,
+     "open_issues": 0,
+     "closed_issues": 10
+    },
+    {
+     "title": "2026-04-08",
+     "state": "closed",
+     "due_on": "2026-04-08T00:00:00Z",
+     "open_issues": 0,
+     "closed_issues": 46
+    },
+    {
+     "title": "2026-08-25",
+     "state": "closed",
+     "due_on": "2026-08-25T00:00:00Z",
+     "open_issues": 0,
+     "closed_issues": 68
+    },
+    {
+     "title": "2027-01-07",
+     "state": "open",
+     "due_on": "2027-01-07T00:00:00Z",
+     "open_issues": 16,
+     "closed_issues": 45
+    },
+    {
+     "title": "2027-03-30",
+     "state": "open",
+     "due_on": "2027-03-30T00:00:00Z",
+     "open_issues": 46,
+     "closed_issues": 5
+    }
+   ]
+  },
+  {
+   "id": "ucp_tree_main",
+   "url": "https://api.github.com/repos/Universal-Commerce-Protocol/ucp/git/trees/main?recursive=1",
+   "checked_on": "2026-12-08T01:36:37Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://api.github.com/repos/Universal-Commerce-Protocol/ucp/git/trees/main?recursive=1",
+   "sha256": "c9fc7f2cee9627280a53ac99bcf241ebca820af0a6e8a569999746f5f7fb015a",
+   "bytes": 135701,
+   "observed": {
+    "truncated": false,
+    "present": {
+     "docs/specification/common/ask/index.md": true,
+     "docs/specification/common/feed/index.md": true,
+     "docs/specification/shopping/catalog/feed.md": true,
+     "docs/specification/food/checkout/index.md": true,
+     "docs/specification/lodging/booking/index.md": true,
+     "docs/specification/shopping/extensions/purchase-options.md": true,
+     "docs/specification/shopping/extensions/return-policy.md": true,
+     "docs/specification/common/location/index.md": true,
+     "docs/specification/shopping/checkout/a2a.md": true
+    }
+   }
+  },
+  {
+   "id": "ucp_tree_v2026-08-25",
+   "url": "https://api.github.com/repos/Universal-Commerce-Protocol/ucp/git/trees/v2026-08-25?recursive=1",
+   "checked_on": "2026-12-08T01:36:37Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://api.github.com/repos/Universal-Commerce-Protocol/ucp/git/trees/v2026-08-25?recursive=1",
+   "sha256": "8a42b15b73afac14a15d64c6620aa1c00d36e508a999383c9a5811c385707097",
+   "bytes": 101313,
+   "observed": {
+    "truncated": false,
+    "present": {
+     "docs/specification/common/ask/index.md": false,
+     "docs/specification/common/feed/index.md": false,
+     "docs/specification/shopping/catalog/feed.md": false,
+     "docs/specification/food/checkout/index.md": false,
+     "docs/specification/lodging/booking/index.md": false,
+     "docs/specification/shopping/extensions/purchase-options.md": false,
+     "docs/specification/shopping/extensions/return-policy.md": false,
+     "docs/specification/common/location/index.md": true,
+     "docs/specification/shopping/checkout/a2a.md": true
+    }
+   }
+  },
+  {
+   "id": "ucp_pr_1073_webmcp_binding",
+   "url": "https://api.github.com/repos/Universal-Commerce-Protocol/ucp/pulls/1073",
+   "checked_on": "2026-12-08T01:36:38Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://api.github.com/repos/Universal-Commerce-Protocol/ucp/pulls/1073",
+   "sha256": "afcdd5cf2ea83e55c06f456fade2f0d43c90d22996c9ab9c589ef8381449a92c",
+   "bytes": 26485,
+   "observed": {
+    "title": "feat: [DRAFT] add WebMCP transport binding",
+    "state": "open",
+    "merged": false,
+    "merged_at": null,
+    "updated_at": "2026-12-08T00:59:46Z",
+    "milestone": "2027-01-07"
+   }
+  },
+  {
+   "id": "ucp_pr_866_feed",
+   "url": "https://api.github.com/repos/Universal-Commerce-Protocol/ucp/pulls/866",
+   "checked_on": "2026-12-08T01:36:38Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://api.github.com/repos/Universal-Commerce-Protocol/ucp/pulls/866",
+   "sha256": "49157f614fe03ef905f51cfdba55109c4ba701551307ac381b3ee41699fc5918",
+   "bytes": 31959,
+   "observed": {
+    "title": "feat: feed capability for bulk catalog access",
+    "state": "closed",
+    "merged": true,
+    "merged_at": "2026-12-01T04:12:31Z",
+    "updated_at": "2026-12-01T18:21:51Z",
+    "milestone": "2027-01-07"
+   }
+  },
+  {
+   "id": "ucp_org_repos",
+   "url": "https://api.github.com/orgs/Universal-Commerce-Protocol/repos?per_page=100",
+   "checked_on": "2026-12-08T01:36:39Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://api.github.com/orgs/Universal-Commerce-Protocol/repos?per_page=100",
+   "sha256": "7dc1cea3388c9071a23a0a390d080a0e6ac8b90bac3e7aa9d555a6d675290494",
+   "bytes": 52170,
+   "observed": {
+    "ucp": {
+     "description": "Specification and documentation for the Universal Commerce Protocol (UCP)",
+     "pushed_at": "2026-12-07T22:42:28Z"
+    },
+    "python-sdk": {
+     "description": "The official Python SDK for UCP",
+     "pushed_at": "2026-12-07T13:25:10Z"
+    },
+    "samples": {
+     "description": "Samples for UCP",
+     "pushed_at": "2026-12-08T00:58:53Z"
+    },
+    "conformance": {
+     "description": "Conformance Tests for UCP",
+     "pushed_at": "2026-12-08T01:20:09Z"
+    },
+    "js-sdk": {
+     "description": "The official JavaScript SDK for UCP",
+     "pushed_at": "2026-12-07T13:25:26Z"
+    },
+    "ucp-schema": {
+     "description": "UCP schema validator",
+     "pushed_at": "2026-12-07T17:41:48Z"
+    },
+    "meeting-minutes": {
+     "description": "A dedicated public repository designed to allow expansion to cover governance council meeting notes, etc",
+     "pushed_at": "2026-12-07T11:19:09Z"
+    },
+    ".github": {
+     "description": "This repository is for cross-repository configs (Code of Conduct, Linters) and implements PR triage via GitHub Code Owners",
+     "pushed_at": "2026-12-04T15:51:53Z"
+    }
+   }
+  },
+  {
+   "id": "ucp_python_sdk_release_latest",
+   "url": "https://api.github.com/repos/Universal-Commerce-Protocol/python-sdk/releases/latest",
+   "checked_on": "2026-12-08T01:36:39Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://api.github.com/repos/Universal-Commerce-Protocol/python-sdk/releases/latest",
+   "sha256": "1fc600e82758384d08388c752b19a4d830cfd42c3b738777f4c9594f413195d4",
+   "bytes": 4232,
+   "observed": {
+    "tag_name": "v20260825.0.0",
+    "published_at": "2026-12-04T09:59:38Z",
+    "prerelease": false,
+    "message": null
+   }
+  },
+  {
+   "id": "ucp_head",
+   "url": "https://api.github.com/repos/Universal-Commerce-Protocol/ucp/commits?per_page=1",
+   "checked_on": "2026-12-08T01:36:40Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://api.github.com/repos/Universal-Commerce-Protocol/ucp/commits?per_page=1",
+   "sha256": "53723ea9be5c816f33988c410d12c2e2204d034cc85675c7bdd59c2f27dc2f91",
+   "bytes": 10734,
+   "observed": {
+    "sha": "72d6977ff724f2a191ac3c334981d81a5651108a",
+    "date": "2026-12-07T11:16:52Z",
+    "message": "fix(schemas): omit instrument credential from responses (#893)"
+   }
+  },
+  {
+   "id": "ucp_announcements_md",
+   "url": "https://raw.githubusercontent.com/Universal-Commerce-Protocol/ucp/main/docs/documentation/announcements.md",
+   "checked_on": "2026-12-08T01:36:43Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://raw.githubusercontent.com/Universal-Commerce-Protocol/ucp/main/docs/documentation/announcements.md",
+   "sha256": "15f89c79019829bc166b7a7d8741540468a5a9deb89f05eb1a69a5b25dcda0f1",
+   "bytes": 8990,
+   "observed": {
+    "first_headings": [
+     "## November 13, 2026: Nominations Open for the B2B Procurement Technical Council (B2B Procurement TC)",
+     "## November 13, 2026: Nominations Open for the Local Services Technical Council (Local Services TC)",
+     "## November 12, 2026: UCP Food: Checkout Capability Draft Spec Release",
+     "## September 25, 2026: UCP Lodging: Booking Capability Draft Spec Release",
+     "## September 2, 2026: Payments Technical Council (Payments TC) Formed",
+     "## August 25, 2026: Protocol Release v2026-08-25",
+     "## August 11, 2026: Lodging Technical Council (Lodging TC) Formed",
+     "## July 16, 2026: Food Technical Council (Food TC) Formed"
+    ]
+   }
+  },
+  {
+   "id": "ucp_gc_minutes_2026-12-04",
+   "url": "https://raw.githubusercontent.com/Universal-Commerce-Protocol/meeting-minutes/main/gc/2026/GC-2026-12-04.md",
+   "checked_on": "2026-12-08T01:36:43Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://raw.githubusercontent.com/Universal-Commerce-Protocol/meeting-minutes/main/gc/2026/GC-2026-12-04.md",
+   "sha256": "502bbefd7c910c691f9f1d14430e6daa35ab5a374f7371a099b00ac075d1d963",
+   "bytes": 3957,
+   "observed": {
+    "terms": {
+     "December 11, 2026": true,
+     "December 8, 2026": true,
+     "Buy Now, Pay Later": true,
+     "Card Network Tokenization": true,
+     "UCP Incubator": true
+    },
+    "attendance": [
+     "- **Present:** Amit Handa, Ilya Grigorik, Twum Djin"
+    ]
+   }
+  },
+  {
+   "id": "ucp_gc_minutes_2026-11-13",
+   "url": "https://raw.githubusercontent.com/Universal-Commerce-Protocol/meeting-minutes/main/gc/2026/GC-2026-11-13.md",
+   "checked_on": "2026-12-08T01:36:43Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://raw.githubusercontent.com/Universal-Commerce-Protocol/meeting-minutes/main/gc/2026/GC-2026-11-13.md",
+   "sha256": "0567e76d5ad19f1844a3415ce568454ea32a920fc92b13099ab1c2ecb76abef5",
+   "bytes": 2526,
+   "observed": {
+    "pap_lines": [
+     "- **Notes:** Recapped key themes from the UCP Contributor Summit, including vertical strategy and personal agent strategy (boundary between PAP and UCP).",
+     "- **Agreement:** On vertical strategy, GC members aligned on incubating lightweight schemas that leverage common UCP design patterns. On personal agent strategy, GC members agreed to explore any overlaps between PAP and UCP more closely to avoid fragmentation."
+    ]
+   }
+  },
+  {
+   "id": "ucp_gc_minutes_2026-10-30",
+   "url": "https://raw.githubusercontent.com/Universal-Commerce-Protocol/meeting-minutes/main/gc/2026/GC-2026-10-30.md",
+   "checked_on": "2026-12-08T01:36:43Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://raw.githubusercontent.com/Universal-Commerce-Protocol/meeting-minutes/main/gc/2026/GC-2026-10-30.md",
+   "sha256": "35343dd43b9c94b11341a83c5deab2e495524eee0a04c04fe74fed7d3bd44b9c",
+   "bytes": 1796,
+   "observed": {
+    "terms": {
+     "Agentic Donations": true,
+     "Local Services": true,
+     "B2B": true
+    }
+   }
+  },
+  {
+   "id": "acp_spec_contents",
+   "url": "https://api.github.com/repos/agentic-commerce-protocol/agentic-commerce-protocol/contents/spec",
+   "checked_on": "2026-12-08T01:36:44Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://api.github.com/repos/agentic-commerce-protocol/agentic-commerce-protocol/contents/spec",
+   "sha256": "b37c90fea4adb4d5d35182fede4b472abfa6610cc3407ece15826ccf02c4176e",
+   "bytes": 5377,
+   "observed": {
+    "names": [
+     "2025-09-29",
+     "2025-12-12",
+     "2026-01-16",
+     "2026-01-30",
+     "2026-04-17",
+     "unreleased"
+    ]
+   }
+  },
+  {
+   "id": "acp_repo",
+   "url": "https://api.github.com/repos/agentic-commerce-protocol/agentic-commerce-protocol",
+   "checked_on": "2026-12-08T01:36:44Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://api.github.com/repos/agentic-commerce-protocol/agentic-commerce-protocol",
+   "sha256": "65de92f08e12de5115f1c9b148fb7208285941394ea17c2eeb6fba83c285eacb",
+   "bytes": 8259,
+   "observed": {
+    "description": "The Agentic Commerce Protocol (ACP) is an interaction model and open standard for connecting buyers, their AI agents, and businesses to complete purchases seamlessly. The specification is currently maintained by OpenAI and Stripe.",
+    "license": "Apache-2.0",
+    "created_at": "2025-09-29T04:09:29Z",
+    "pushed_at": "2026-07-18T04:51:51Z",
+    "homepage": "https://agenticcommerce.dev",
+    "open_issues_count": 155,
+    "archived": false
+   }
+  },
+  {
+   "id": "acp_head",
+   "url": "https://api.github.com/repos/agentic-commerce-protocol/agentic-commerce-protocol/commits?per_page=1",
+   "checked_on": "2026-12-08T01:36:45Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://api.github.com/repos/agentic-commerce-protocol/agentic-commerce-protocol/commits?per_page=1",
+   "sha256": "7c180568732c9b219cad650dc7d61a987187d654cb78f9ffce77eff437574ca5",
+   "bytes": 18660,
+   "observed": {
+    "sha": "7fdd78df677a94dce04c770644b0fbbb1401272b",
+    "date": "2026-07-18T04:51:51Z",
+    "message": "SEP: Optional product URL on checkout Item (#281)"
+   }
+  },
+  {
+   "id": "acp_pulls_recent",
+   "url": "https://api.github.com/repos/agentic-commerce-protocol/agentic-commerce-protocol/pulls?state=all&sort=updated&direction=desc&per_page=8",
+   "checked_on": "2026-12-08T01:36:45Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://api.github.com/repos/agentic-commerce-protocol/agentic-commerce-protocol/pulls?state=all&sort=updated&direction=desc&per_page=8",
+   "sha256": "c65e7ec00b8978b001b993209b19378682a1554e11d9977bf1250fa2fca4f0af",
+   "bytes": 173510,
+   "observed": [
+    {
+     "number": 20,
+     "title": "docs: add community implementation — ACP + zkML authorization",
+     "state": "closed",
+     "merged_at": null,
+     "updated_at": "2026-12-05T20:15:48Z"
+    },
+    {
+     "number": 339,
+     "title": "fix(examples): reconcile stacked discount totals",
+     "state": "open",
+     "merged_at": null,
+     "updated_at": "2026-12-02T13:15:08Z"
+    },
+    {
+     "number": 338,
+     "title": "fix: use adjustments[] in the webhook order examples",
+     "state": "open",
+     "merged_at": null,
+     "updated_at": "2026-12-01T22:35:38Z"
+    },
+    {
+     "number": 316,
+     "title": "SEP: Dispute Resolution Extension for Agent-Initiated Transactions (ATDRP) (#303)",
+     "state": "open",
+     "merged_at": null,
+     "updated_at": "2026-11-26T07:06:55Z"
+    },
+    {
+     "number": 326,
+     "title": "Require idempotency keys for MCP checkout mutations",
+     "state": "open",
+     "merged_at": null,
+     "updated_at": "2026-11-24T17:54:36Z"
+    },
+    {
+     "number": 330,
+     "title": "SEP #329: Verifiable Approval Receipts (VAR/1) — two-field reference to independently veri",
+     "state": "open",
+     "merged_at": null,
+     "updated_at": "2026-11-23T16:13:57Z"
+    },
+    {
+     "number": 296,
+     "title": "Require Idempotency-Key for mutating MCP checkout tools",
+     "state": "open",
+     "merged_at": null,
+     "updated_at": "2026-11-14T00:41:30Z"
+    },
+    {
+     "number": 314,
+     "title": "docs: optional host-side authorization before ACP spend steps",
+     "state": "open",
+     "merged_at": null,
+     "updated_at": "2026-10-06T17:37:27Z"
+    }
+   ]
+  },
+  {
+   "id": "acp_pulls_closed_recent",
+   "url": "https://api.github.com/repos/agentic-commerce-protocol/agentic-commerce-protocol/pulls?state=closed&sort=updated&direction=desc&per_page=50",
+   "checked_on": "2026-12-08T01:36:47Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://api.github.com/repos/agentic-commerce-protocol/agentic-commerce-protocol/pulls?state=closed&sort=updated&direction=desc&per_page=50",
+   "sha256": "24e25da5b7111c1444b86ca38c7936fef0e01f8a6fb7d1ce72a8a19c050ec19c",
+   "bytes": 1210918,
+   "observed": {
+    "most_recent_merged_at": "2026-07-18T04:51:52Z"
+   }
+  },
+  {
+   "id": "acp_maintainers_md",
+   "url": "https://raw.githubusercontent.com/agentic-commerce-protocol/agentic-commerce-protocol/main/MAINTAINERS.md",
+   "checked_on": "2026-12-08T01:36:47Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://raw.githubusercontent.com/agentic-commerce-protocol/agentic-commerce-protocol/main/MAINTAINERS.md",
+   "sha256": "ef1c0d452f8a01c4094a51452c8a00f41df1924e6b74005d96aa4cae28c15d2b",
+   "bytes": 130,
+   "observed": {
+    "lines": [
+     "# Maintainers",
+     "Below are the current maintainers of the Agentic Commerce Protocol.",
+     "## Lead maintainers",
+     "- OpenAI",
+     "- Stripe",
+     "- Meta"
+    ]
+   }
+  },
+  {
+   "id": "acp_readme",
+   "url": "https://raw.githubusercontent.com/agentic-commerce-protocol/agentic-commerce-protocol/main/README.md",
+   "checked_on": "2026-12-08T01:36:47Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://raw.githubusercontent.com/agentic-commerce-protocol/agentic-commerce-protocol/main/README.md",
+   "sha256": "a427ed74696286be7804bb3a4c5dc4c9461b4862da1ed461eeb3e723b03bca9a",
+   "bytes": 8490,
+   "observed": {
+    "lines": [
+     "[![Maintained by](https://img.shields.io/badge/Maintained%20by-OpenAI%20%26%20Stripe-00ADD8.svg)](MAINTAINERS.md)",
+     "[![Status](https://img.shields.io/badge/Status-Beta-blue.svg)](changelog/)",
+     "The specification is [maintained](MAINTAINERS.md) by **OpenAI** and **Stripe** and is currently in `beta`.",
+     "- Use OpenAI's implementation to integrate with ChatGPT and other AI agent surfaces.",
+     "ACP is jointly governed by **OpenAI** and **Stripe** as Founding Maintainers, with a clear path toward broader community governance.",
+     "- **Maintainers**: [MAINTAINERS.md](MAINTAINERS.md)"
+    ]
+   }
+  },
+  {
+   "id": "ap2_release_latest",
+   "url": "https://api.github.com/repos/google-agentic-commerce/AP2/releases/latest",
+   "checked_on": "2026-12-08T01:37:10Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://api.github.com/repos/google-agentic-commerce/AP2/releases/latest",
+   "sha256": "2c80926b93655d4fb43eb7e64a8de008cbc523831cba082b0983f96b80ba32ca",
+   "bytes": 2132,
+   "observed": {
+    "tag_name": "v0.2.0",
+    "published_at": "2026-04-28T12:40:54Z",
+    "prerelease": false,
+    "message": null
+   }
+  },
+  {
+   "id": "ap2_head",
+   "url": "https://api.github.com/repos/google-agentic-commerce/AP2/commits?per_page=1",
+   "checked_on": "2026-12-08T01:37:11Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://api.github.com/repos/google-agentic-commerce/AP2/commits?per_page=1",
+   "sha256": "957d104b886c6e6474f7bd6b48051a44e9f01cf59263411c194ad065c4fb1fcb",
+   "bytes": 4502,
+   "observed": {
+    "sha": "e1ea56db72a6385bce3e5c1112b3a56ce60acb43",
+    "date": "2026-04-29T16:51:41Z",
+    "message": "fix: remove uvlock (#246)"
+   }
+  },
+  {
+   "id": "ap2_changelog",
+   "url": "https://raw.githubusercontent.com/google-agentic-commerce/AP2/main/CHANGELOG.md",
+   "checked_on": "2026-12-08T01:37:11Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://raw.githubusercontent.com/google-agentic-commerce/AP2/main/CHANGELOG.md",
+   "sha256": "722acecf7721c349d9d1a3ea3124068362379806c5ea33227ecd70a0570b659c",
+   "bytes": 361,
+   "observed": {
+    "version_headings": [
+     "## 0.1.0 (2025-09-16)",
+     "## 0.2.0 (2026-04-28)"
+    ]
+   }
+  },
+  {
+   "id": "ap2_mkdocs_yml",
+   "url": "https://raw.githubusercontent.com/google-agentic-commerce/AP2/main/mkdocs.yml",
+   "checked_on": "2026-12-08T01:37:11Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://raw.githubusercontent.com/google-agentic-commerce/AP2/main/mkdocs.yml",
+   "sha256": "4036d0c488f54cd0506d85f3d9a6669eabfbfa8a6c04aa13c7a538ef5cd442e6",
+   "bytes": 4816,
+   "observed": {
+    "lines": [
+     "site_name: AP2 - Agent Payments Protocol Documentation",
+     "site_url: https://ap2-protocol.org/",
+     "repo_url: https://github.com/google-agentic-commerce/AP2",
+     "copyright: Copyright 2025 Google. Licensed under the Apache License, Version 2.0."
+    ]
+   }
+  },
+  {
+   "id": "ap2_docs_index",
+   "url": "https://raw.githubusercontent.com/google-agentic-commerce/AP2/main/docs/index.md",
+   "checked_on": "2026-12-08T01:37:12Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://raw.githubusercontent.com/google-agentic-commerce/AP2/main/docs/index.md",
+   "sha256": "6b083eefdc1d2c465694b5ed6b4ffc21954701735ace38bbdff3caba752f1e6c",
+   "bytes": 8949,
+   "observed": {
+    "fido_lines": [
+     "[:octicons-arrow-right-24: AP2 v0.2 Release and FIDO Alliance Donation](https://blog.google/products-and-platforms/platforms/google-pay/agent-payments-protocol-fido-alliance/)",
+     "[:octicons-arrow-right-24: FIDO Alliance to Develop Standards for Trusted AI Agent Interactions](https://fidoalliance.org/fido-alliance-to-develop-standards-for-trusted-ai-agent-interactions/)",
+     "Our public GitHub repo hosts the lastest version of AP2 specification, documentation and SDK. Standardization of the specification will continue within the Agentic Authentication Technical and Payments Technical Working Groups in FIDO."
+    ],
+    "gemini_mentioned": false
+   }
+  },
+  {
+   "id": "ap2_repo_readme",
+   "url": "https://raw.githubusercontent.com/google-agentic-commerce/AP2/main/README.md",
+   "checked_on": "2026-12-08T01:37:12Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://raw.githubusercontent.com/google-agentic-commerce/AP2/main/README.md",
+   "sha256": "95e85952570c9d367b32e12ed3858b6a23b9d5ff472216b3c2658d3d738e54a4",
+   "bytes": 5658,
+   "observed": {
+    "fido_lines": []
+   }
+  },
+  {
+   "id": "a2a_release_latest",
+   "url": "https://api.github.com/repos/a2aproject/A2A/releases/latest",
+   "checked_on": "2026-12-08T01:37:12Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://api.github.com/repos/a2aproject/A2A/releases/latest",
+   "sha256": "283eaa140eb4e412ddca243846b4d2b8c5c74e945cc870ee086fdb5720c5f307",
+   "bytes": 2630,
+   "observed": {
+    "tag_name": "v1.0.1",
+    "published_at": "2026-05-28T11:34:36Z",
+    "prerelease": false,
+    "message": null
+   }
+  },
+  {
+   "id": "a2a_tags",
+   "url": "https://api.github.com/repos/a2aproject/A2A/tags?per_page=10",
+   "checked_on": "2026-12-08T01:37:13Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://api.github.com/repos/a2aproject/A2A/tags?per_page=10",
+   "sha256": "f72e9fee04231e68c94d4c59c52c126c8849806fc45bac3fd10b08d79ff4eabb",
+   "bytes": 4007,
+   "observed": {
+    "names": [
+     "v1.1.0-rc",
+     "v1.0.1",
+     "v1.0.0",
+     "v1.0.0-rc",
+     "v0.3.0",
+     "v0.2.6",
+     "v0.2.5",
+     "v0.2.4",
+     "v0.2.3",
+     "v0.2.2"
+    ]
+   }
+  },
+  {
+   "id": "a2a_release_object_for_tag_v1.1.0-rc",
+   "url": "https://api.github.com/repos/a2aproject/A2A/releases/tags/v1.1.0-rc",
+   "checked_on": "2026-12-08T01:37:13Z",
+   "method": "direct HTTPS GET",
+   "status": 404,
+   "final_url": "https://api.github.com/repos/a2aproject/A2A/releases/tags/v1.1.0-rc",
+   "sha256": "010563d2cfb8f1e87f700936ce59ee3a33364da46e3db41b0049227918ece74d",
+   "bytes": 133,
+   "observed": {
+    "tag_name": null,
+    "published_at": null,
+    "prerelease": null,
+    "message": "Not Found"
+   }
+  },
+  {
+   "id": "a2a_tag_ref_v1.1.0-rc",
+   "url": "https://api.github.com/repos/a2aproject/A2A/git/ref/tags/v1.1.0-rc",
+   "checked_on": "2026-12-08T01:37:13Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://api.github.com/repos/a2aproject/A2A/git/ref/tags/v1.1.0-rc",
+   "sha256": "25f36d26b1f6fe5d4b86ad424e737eef3e4acde29355251b901b3d6253b81613",
+   "bytes": 339,
+   "observed": {
+    "ref": "refs/tags/v1.1.0-rc",
+    "object": {
+     "sha": "78e1d6a1f7f118c8e9bc830b04a8579c1119cb78",
+     "type": "commit",
+     "url": "https://api.github.com/repos/a2aproject/A2A/git/commits/78e1d6a1f7f118c8e9bc830b04a8579c1119cb78"
+    },
+    "message": null
+   }
+  },
+  {
+   "id": "a2a_org_repos",
+   "url": "https://api.github.com/orgs/a2aproject/repos?per_page=100",
+   "checked_on": "2026-12-08T01:37:15Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://api.github.com/orgs/a2aproject/repos?per_page=100",
+   "sha256": "9bdc4354f479eaf2e19153f11a6d296ef61cfeae0bb264bf933348b7d1582ab0",
+   "bytes": 140381,
+   "observed": {
+    "A2A": {
+     "description": "Agent2Agent (A2A) is an open protocol enabling communication and interoperability between opaque agentic applications.",
+     "created_at": "2025-03-25T18:44:21Z",
+     "pushed_at": "2026-12-07T13:11:45Z"
+    },
+    "a2a-tck": {
+     "description": null,
+     "created_at": "2025-05-21T15:02:55Z",
+     "pushed_at": "2026-11-18T07:21:38Z"
+    },
+    "a2a-inspector": {
+     "description": "Validation Tools for A2A Agents",
+     "created_at": "2025-06-10T14:54:09Z",
+     "pushed_at": "2026-12-03T09:11:33Z"
+    },
+    "a2a-rs": {
+     "description": "A2A Rust SDK",
+     "created_at": "2026-04-03T15:29:13Z",
+     "pushed_at": "2026-12-07T03:32:56Z"
+    },
+    "a2a-cli": {
+     "description": "The official command-line interface for interacting with A2A (Agent2Agent) compatible agents.",
+     "created_at": "2026-07-28T15:03:13Z",
+     "pushed_at": "2026-12-07T18:33:34Z"
+    }
+   }
+  },
+  {
+   "id": "a2a_tck_readme",
+   "url": "https://raw.githubusercontent.com/a2aproject/a2a-tck/main/README.md",
+   "checked_on": "2026-12-08T01:37:15Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://raw.githubusercontent.com/a2aproject/a2a-tck/main/README.md",
+   "sha256": "ac8bc8f54eba124164b98bd225f8b8d937570e6a64b20596baf0b814a2ccb4d5",
+   "bytes": 7095,
+   "observed": {
+    "first_lines": [
+     "# A2A Protocol Technology Compatibility Kit (TCK)",
+     "A compatibility test suite that validates [A2A (Agent-to-Agent) Protocol](https://google.github.io/A2A/) implementations across three transports: gRPC, JSON-RPC, and HTTP+JSON.",
+     "## Requirements",
+     "- Python 3.11+"
+    ]
+   }
+  },
+  {
+   "id": "mcp_release_latest",
+   "url": "https://api.github.com/repos/modelcontextprotocol/modelcontextprotocol/releases/latest",
+   "checked_on": "2026-12-08T01:37:17Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://api.github.com/repos/modelcontextprotocol/modelcontextprotocol/releases/latest",
+   "sha256": "029ac3067a6ab56ccd5c682256e98a1ee8927e835ef9a64d5e8ebef0c8c9f5d8",
+   "bytes": 2527,
+   "observed": {
+    "tag_name": "2026-07-28",
+    "published_at": "2026-07-28T16:47:49Z",
+    "prerelease": false,
+    "message": null
+   }
+  },
+  {
+   "id": "mcp_blog_posts_dir",
+   "url": "https://api.github.com/repos/modelcontextprotocol/modelcontextprotocol/contents/blog/content/posts",
+   "checked_on": "2026-12-08T01:37:17Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://api.github.com/repos/modelcontextprotocol/modelcontextprotocol/contents/blog/content/posts",
+   "sha256": "de0495e8363bd1a75c084e53de5d56977a97b1b1e0843587382e9227946c6994",
+   "bytes": 35367,
+   "observed": {
+    "count": 31,
+    "recent": [
+     "client_registration",
+     "enterprise-managed-auth",
+     "exploring-file-uploads-and-downloads-in-mcp.md",
+     "mcp-release-cycle.md",
+     "mcp-turns-two.md",
+     "welcome-to-mcp-blog.md"
+    ]
+   }
+  },
+  {
+   "id": "mcp_release_cycle_post_source",
+   "url": "https://raw.githubusercontent.com/modelcontextprotocol/modelcontextprotocol/main/blog/content/posts/mcp-release-cycle.md",
+   "checked_on": "2026-12-08T01:37:17Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://raw.githubusercontent.com/modelcontextprotocol/modelcontextprotocol/main/blog/content/posts/mcp-release-cycle.md",
+   "sha256": "fc36cdd21fa14d53192db45db2a6125a28388627dc2185b60bc64321651f9641",
+   "bytes": 8320,
+   "observed": {
+    "front_matter": [
+     "title: \"A More Predictable Release Cycle for MCP\"",
+     "date: \"2026-11-11T09:00:00+00:00\"",
+     "author:"
+    ],
+    "terms": {
+     "2027-03-30": true,
+     "March 30, 2027": true,
+     "six-month": true,
+     "six months": true,
+     "September": true,
+     "Luca Chang": true,
+     "soft freeze": true,
+     "hard freeze": true
+    },
+    "date_lines": [
+     "For the next release, we're targeting **March 30, 2027** - expect MCP version `2027-03-30` to land then.",
+     "[![Timeline for specification targets 2027-03-30 and 2027-09-28, showing the two-month overlap between March stabilization and September planning, Tier 1 SDK betas, soft and hard freezes, and the six-month release cadence.](/posts/images/mcp-release-cycle/timeline.png)](/posts/images/mcp-release-cyc"
+    ]
+   }
+  },
+  {
+   "id": "webmcp_head",
+   "url": "https://api.github.com/repos/webmachinelearning/webmcp/commits?per_page=1",
+   "checked_on": "2026-12-08T01:37:18Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://api.github.com/repos/webmachinelearning/webmcp/commits?per_page=1",
+   "sha256": "e833de1dd4ea912e3284f837d5295ad4c08ee94627af40e58a369f743c7f7060",
+   "bytes": 4524,
+   "observed": {
+    "sha": "6e0eaa0ab201d1e93d6a42ee297e38ef4dcb6b59",
+    "date": "2026-12-04T17:20:18Z",
+    "message": "Default `exposedTo` to an empty sequence (#404)"
+   }
+  },
+  {
+   "id": "webmcp_rendered_draft_gh_pages",
+   "url": "https://raw.githubusercontent.com/webmachinelearning/webmcp/gh-pages/index.html",
+   "checked_on": "2026-12-08T01:37:18Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://raw.githubusercontent.com/webmachinelearning/webmcp/gh-pages/index.html",
+   "sha256": "8374ae2f2e5856e3c173c2cca84f74020e0c73b86e03673239d7598d2d26bbe2",
+   "bytes": 600261,
+   "observed": {
+    "status": [
+     "Draft Community Group Report"
+    ],
+    "dates": [
+     "2026-12-04"
+    ],
+    "terms": {
+     "not a W3C Standard": true,
+     "waitForToolsUntil": true,
+     "exposedTo": true,
+     "fromOrigins": true,
+     "interface Tool": false,
+     "document.modelContext": false,
+     "navigator.modelContext": false,
+     "toolparamdescription": false,
+     "toolname": true
+    }
+   }
+  },
+  {
+   "id": "webmcp_implementation_status",
+   "url": "https://raw.githubusercontent.com/webmachinelearning/webmcp/main/implementation-status.md",
+   "checked_on": "2026-12-08T01:37:19Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://raw.githubusercontent.com/webmachinelearning/webmcp/main/implementation-status.md",
+   "sha256": "3ec70f24ffa198998c8b90a6eae8fecb743f45e027ed937a8e20203f789d38f4",
+   "bytes": 3213,
+   "observed": {
+    "lines": [
+     "The [`@w3c/webmcp-polyfill`](https://www.npmjs.com/package/@w3c/webmcp-polyfill) npm package provides `document.modelContext` where it isn't natively available, so pages can register and test tools. Connecting to a browser agent still requires native browser support.",
+     "WebMCP is supported in [Leo AI chat](https://brave.com/leo/) as of the [Brave 1.102.2](https://github.com/brave/brave-core/pull/40616#issuecomment-6823128067) release (expected on January 5, 2027).",
+     "WebMCP is supported in [ChatGPT Desktop](https://chatgpt.com/download/).",
+     "An [Origin Trial](https://developer.chrome.com/blog/ai-webmcp-origin-trial) is live in Chrome 149.",
+     "An [Origin Trial](https://developer.microsoft.com/en-us/microsoft-edge/origin-trials/trials/0b76fe60-b266-458e-a285-04e375c0c31a) is live in Edge 150.",
+     "WebMCP for [Web Apps](https://wearables.developer.meta.com/docs/develop/webapps/agent-tools) is coming soon, letting Meta AI on the glasses call tools registered with `document.modelContext.registerTool()`.",
+     "It is off by default and enabled per device, either in Developer Mode or for wearers in the rollout."
+    ]
+   }
+  },
+  {
+   "id": "webmcp_index_bs_source",
+   "url": "https://raw.githubusercontent.com/webmachinelearning/webmcp/main/index.bs",
+   "checked_on": "2026-12-08T01:37:42Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://raw.githubusercontent.com/webmachinelearning/webmcp/main/index.bs",
+   "sha256": "7ac88a06fb8f7c9e901cea6b28e6795337b09afd8fb5284f0d909d0642e0e016",
+   "bytes": 110944,
+   "observed": {
+    "status_lines": [
+     "Title: WebMCP",
+     "Shortname: webmcp",
+     "Level: None",
+     "Status: CG-DRAFT",
+     "Group: webml",
+     "Editor: Brandon Walderman, Microsoft https://www.microsoft.com, brwalder@microsoft.com, w3cid 115877",
+     "Editor: Khushal Sagar, Google https://www.google.com, khushalsagar@google.com, w3cid 122787",
+     "Editor: Dominic Farolino, Google https://www.google.com, domfarolino@google.com, w3cid 102763",
+     "Editor: Samuel Dallstream, Microsoft https://www.microsoft.com, sadallst@microsoft.com, w3cid 121507"
+    ],
+    "idl_lines": [
+     "{{ModelContext/registerTool()}} to throw a {{TypeError}} during dictionary conversion.",
+     "partial interface Document {",
+     "[SecureContext, SameObject] readonly attribute ModelContext modelContext;",
+     "The {{ModelContext}} interface provides methods for web applications to register and manage tools that can be invoked by [=agents=].",
+     "interface ModelContext : EventTarget {",
+     "|realm|, a {{ToolAnnotations}} dictionary whose {{ToolAnnotations/readOnlyHint}} is",
+     "The {{ModelContextTool}} dictionary describes a tool that can be invoked by [=agents=].",
+     "dictionary ModelContextTool {",
+     "dictionary ToolAnnotations {",
+     "dictionary ToolExecuteCallbackOptions {",
+     "The {{ToolAnnotations}} dictionary provides optional metadata about a tool:",
+     "The {{ToolExecuteCallbackOptions}} dictionary carries options passed to a tool's",
+     "The {{ModelContextRegisterToolOptions}} dictionary carries information pertaining to a tool's",
+     "registration, in contrast with the {{ModelContextTool}} dictionary which carries the tool"
+    ],
+    "terms": {
+     "waitForToolsUntil": true,
+     "exposedTo": true,
+     "fromOrigins": true,
+     "executeTool": true,
+     "toolname": false,
+     "tooldescription": false
+    }
+   }
+  },
+  {
+   "id": "pap_repo",
+   "url": "https://api.github.com/repos/personal-agent-protocol/personal-agent-protocol",
+   "checked_on": "2026-12-08T01:37:43Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://api.github.com/repos/personal-agent-protocol/personal-agent-protocol",
+   "sha256": "4f56dc0b047e104ad88c6006d3c4850152d81246280f9c2621b8a02f14e68feb",
+   "bytes": 7860,
+   "observed": {
+    "description": "Personal Agent Protocol, \"poppy\" for short",
+    "license": "Apache-2.0",
+    "created_at": "2026-10-14T12:55:45Z",
+    "pushed_at": "2026-12-07T19:03:29Z",
+    "homepage": "https://PersonalAgentProtocol.org",
+    "open_issues_count": 62,
+    "archived": false
+   }
+  },
+  {
+   "id": "pap_versions_json",
+   "url": "https://raw.githubusercontent.com/personal-agent-protocol/personal-agent-protocol/main/content/versions/versions.json",
+   "checked_on": "2026-12-08T01:37:43Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://raw.githubusercontent.com/personal-agent-protocol/personal-agent-protocol/main/content/versions/versions.json",
+   "sha256": "f7bdcbb85787a5158c0f026a54f92f0c732cd487dffe364860f3acd2b812f15f",
+   "bytes": 4190,
+   "observed": [
+    {
+     "id": "1.1",
+     "published": null,
+     "pages": [
+      "spec",
+      "extensions",
+      "extensions/browser-control",
+      "extensions/disclosures",
+      "extensions/links",
+      "extensions/mediated-sign-in",
+      "extensions/operations",
+      "extensions/ucp",
+      "guides"
+     ]
+    },
+    {
+     "id": "1.0",
+     "published": "2026-11-14",
+     "pages": [
+      "extensions",
+      "extensions/browser-control",
+      "extensions/disclosures",
+      "extensions/links",
+      "extensions/mediated-sign-in",
+      "extensions/operations",
+      "extensions/ucp",
+      "guides",
+      "spec"
+     ]
+    },
+    {
+     "id": "0.4",
+     "published": "2026-11-10",
+     "pages": [
+      "extensions",
+      "extensions/browser-control",
+      "extensions/disclosures",
+      "extensions/links",
+      "extensions/mediated-sign-in",
+      "extensions/operations",
+      "extensions/ucp",
+      "guides",
+      "spec"
+     ]
+    },
+    {
+     "id": "0.3",
+     "published": "2026-11-04",
+     "pages": [
+      "extensions",
+      "extensions/disclosures",
+      "extensions/links",
+      "extensions/mediated-sign-in",
+      "extensions/operations",
+      "extensions/ucp",
+      "guides",
+      "spec"
+     ]
+    },
+    {
+     "id": "0.2",
+     "published": "2026-10-24",
+     "pages": [
+      "extensions",
+      "extensions/operations",
+      "guides",
+      "spec"
+     ]
+    },
+    {
+     "id": "0.1",
+     "published": "2026-10-09",
+     "pages": [
+      "extensions",
+      "extensions/operations",
+      "guides",
+      "spec"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pap_tree",
+   "url": "https://api.github.com/repos/personal-agent-protocol/personal-agent-protocol/git/trees/main?recursive=1",
+   "checked_on": "2026-12-08T01:37:44Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://api.github.com/repos/personal-agent-protocol/personal-agent-protocol/git/trees/main?recursive=1",
+   "sha256": "e8a9575a5b8f88c70a5aa0d322576beab82935bb63fe300288aaa31d807f6d30",
+   "bytes": 134121,
+   "observed": {
+    "files_under_versions_1.0": [
+     "app/docs/1.0/extensions.md/route.ts",
+     "app/docs/1.0/extensions/browser-control.md/route.ts",
+     "app/docs/1.0/extensions/disclosures.md/route.ts",
+     "app/docs/1.0/extensions/links.md/route.ts",
+     "app/docs/1.0/extensions/mediated-sign-in.md/route.ts",
+     "app/docs/1.0/extensions/operations.md/route.ts",
+     "app/docs/1.0/extensions/ucp.md/route.ts",
+     "app/docs/1.0/guides.md/route.ts",
+     "app/docs/1.0/spec.md/route.ts",
+     "content/versions/1.0/extensions.mdx",
+     "content/versions/1.0/extensions/browser-control.mdx",
+     "content/versions/1.0/extensions/disclosures.mdx",
+     "content/versions/1.0/extensions/links.mdx",
+     "content/versions/1.0/extensions/mediated-sign-in.mdx",
+     "content/versions/1.0/extensions/operations.mdx",
+     "content/versions/1.0/extensions/ucp.mdx",
+     "content/versions/1.0/guides.mdx",
+     "content/versions/1.0/spec.mdx"
+    ],
+    "license_files": [
+     "LICENSE",
+     "app/license/contributions/page.tsx",
+     "app/license/page.tsx",
+     "public/LICENSE.txt"
+    ],
+    "changelog_files": [
+     "app/docs/changelog.md/route.ts",
+     "app/docs/changelog/archive.md/route.ts",
+     "content/shared/changelog.mdx",
+     "content/shared/changelog/archive.mdx",
+     "lib/changelog.ts"
+    ]
+   }
+  },
+  {
+   "id": "pap_spec_1_0_source",
+   "url": "https://raw.githubusercontent.com/personal-agent-protocol/personal-agent-protocol/main/content/versions/1.0/spec.mdx",
+   "checked_on": "2026-12-08T01:37:44Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://raw.githubusercontent.com/personal-agent-protocol/personal-agent-protocol/main/content/versions/1.0/spec.mdx",
+   "sha256": "559a191127cb81d4e77360cd1cfae35233178a89b71b39c0534142a2bab918d6",
+   "bytes": 190853,
+   "observed": {
+    "terms": {
+     "/.well-known/poppy.json": true,
+     "Web Bot Auth": true,
+     "RFC 9421": true,
+     "Client ID Metadata": true,
+     "Model Context Protocol": true,
+     "OpenAPI": true,
+     "UCP": true,
+     "payment": true,
+     "Payment": false,
+     "MUST treat content from a Company as data": true
+    },
+    "webbotauth_lines": [
+     "| Operator recognition         | Lets existing bot defenses authenticate the operator before application handling.                     | A recommended Web Bot Auth signature provides compatibility with those defenses. An edge that verifies delegated Session JWTs can authenticate the client directly (5.3). |",
+     "[Web Bot Auth](https://datatracker.ietf.org/doc/draft-ietf-webbotauth-httpsig-protocol/),",
+     "| Operator signatures                      | [RFC 9421](https://www.rfc-editor.org/rfc/rfc9421), [Web Bot Auth](https://datatracker.ietf.org/doc/draft-ietf-webbotauth-httpsig-protocol/)                                                                                                                                                                               "
+    ],
+    "payment_lines": [
+     "as contact details, addresses, or payment methods, and `false` otherwise.",
+     "\"instructions\": \"Gift cards are applied with the payment API, before the order is placed.\",",
+     "attacker's account without noticing, and could save payment details, addresses, or health"
+    ],
+    "ucp_lines": [
+     "UCP's [version selection](https://ucp.dev/latest/specification/overview/#version-selection) does:",
+     "such as a UCP Ask endpoint for product questions and a support agent run by another provider. The"
+    ]
+   }
+  },
+  {
+   "id": "pap_extension_ucp_1_0_source",
+   "url": "https://raw.githubusercontent.com/personal-agent-protocol/personal-agent-protocol/main/content/versions/1.0/extensions/ucp.mdx",
+   "checked_on": "2026-12-08T01:37:45Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://raw.githubusercontent.com/personal-agent-protocol/personal-agent-protocol/main/content/versions/1.0/extensions/ucp.mdx",
+   "sha256": "469df0e54d528dca7c63129d674b1a164403ea7166548e21afbd557806750db5",
+   "bytes": 46310,
+   "observed": {
+    "first_lines": [
+     "# UCP extension",
+     "## 1. Introduction {#intro}",
+     "The [Universal Commerce Protocol](https://ucp.dev) (UCP) is an open protocol for agentic commerce:",
+     "how an agent discovers what a business offers, searches its catalog, builds a cart, completes a",
+     "checkout with a negotiated payment handler, follows an order, and asks the business questions. A",
+     "business that speaks UCP publishes a profile at `/.well-known/ucp` that names its capabilities,",
+     "versions, transports, and authorization, and the agent negotiates with it on each request.",
+     "This extension tells a Personal Agent that a Company speaks UCP, and says how the two protocols fit"
+    ],
+    "terms": {
+     "Shopify": false,
+     "checkout": true,
+     "payment": true,
+     "guest": true,
+     "Universal Commerce Protocol": true
+    },
+    "payment_lines": [
+     "checkout with a negotiated payment handler, follows an order, and asks the business questions. A",
+     "Carts, checkouts, orders, catalog search, and payment are defined by UCP, with their schemas,",
+     "- **Payment.** Payment is part of UCP checkout: the Company's UCP profile advertises the payment",
+     "checkout carries the instrument. For a Company that advertises this extension, UCP is its payment"
+    ]
+   }
+  },
+  {
+   "id": "pap_extensions_index_1_0_source",
+   "url": "https://raw.githubusercontent.com/personal-agent-protocol/personal-agent-protocol/main/content/versions/1.0/extensions.mdx",
+   "checked_on": "2026-12-08T01:37:45Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://raw.githubusercontent.com/personal-agent-protocol/personal-agent-protocol/main/content/versions/1.0/extensions.mdx",
+   "sha256": "9551439dbf2eee5809da465d9c084c5f941c76316b076bf1f63fda87abd9d183",
+   "bytes": 3474,
+   "observed": {
+    "headings": [
+     "# Extensions",
+     "## What extensions are {#about}",
+     "## How they work {#how}",
+     "## Extensions {#list}"
+    ],
+    "payment_lines": []
+   }
+  },
+  {
+   "id": "pap_changelog_source",
+   "url": "https://raw.githubusercontent.com/personal-agent-protocol/personal-agent-protocol/main/app/docs/changelog.md/route.ts",
+   "checked_on": "2026-12-08T01:37:45Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://raw.githubusercontent.com/personal-agent-protocol/personal-agent-protocol/main/app/docs/changelog.md/route.ts",
+   "sha256": "afe7a116a6479843cfb58dfabd8c686ad9ae964a1368a784155d0037512eee20",
+   "bytes": 262,
+   "observed": {
+    "headings": [],
+    "date_lines": []
+   }
+  },
+  {
+   "id": "pap_license",
+   "url": "https://raw.githubusercontent.com/personal-agent-protocol/personal-agent-protocol/main/LICENSE",
+   "checked_on": "2026-12-08T01:37:46Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://raw.githubusercontent.com/personal-agent-protocol/personal-agent-protocol/main/LICENSE",
+   "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+   "bytes": 11358,
+   "observed": {
+    "first_lines": [
+     "Apache License",
+     "Version 2.0, January 2004",
+     "http://www.apache.org/licenses/"
+    ]
+   }
+  },
+  {
+   "id": "x402_schemes",
+   "url": "https://api.github.com/repos/x402-foundation/x402/contents/specs/schemes",
+   "checked_on": "2026-12-08T01:37:46Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://api.github.com/repos/x402-foundation/x402/contents/specs/schemes",
+   "sha256": "7af2fc5f49957b91976bbbc63666ba9adef5e96ae17486b7e273ac663d85b4c5",
+   "bytes": 3003,
+   "observed": {
+    "names": [
+     "auth-capture",
+     "batch-settlement",
+     "exact",
+     "upto"
+    ]
+   }
+  },
+  {
+   "id": "x402_extensions",
+   "url": "https://api.github.com/repos/x402-foundation/x402/contents/specs/extensions",
+   "checked_on": "2026-12-08T01:37:46Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://api.github.com/repos/x402-foundation/x402/contents/specs/extensions",
+   "sha256": "ae2376f0241829a4958cb88b92ef4e543bc9557c0e6e36567f17aba09c3b8c4c",
+   "bytes": 8430,
+   "observed": {
+    "names": [
+     "bazaar.md",
+     "builder_code.md",
+     "eip2612_gas_sponsoring.md",
+     "erc20_gas_sponsoring.md",
+     "extension-auth-hints.md",
+     "extension-offer-and-receipt.md",
+     "http-message-signatures.md",
+     "payment_identifier.md",
+     "sign-in-with-x.md"
+    ]
+   }
+  },
+  {
+   "id": "x402_spec_readme",
+   "url": "https://raw.githubusercontent.com/x402-foundation/x402/main/specs/README.md",
+   "checked_on": "2026-12-08T01:37:47Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://raw.githubusercontent.com/x402-foundation/x402/main/specs/README.md",
+   "sha256": "9d2c26572ac4d0dc34d912139bba58d1ca75d170e23cec8d4a674c92c87405f8",
+   "bytes": 265,
+   "observed": {
+    "lines": []
+   }
+  },
+  {
+   "id": "aws_fiat_extension_for_x402",
+   "url": "https://api.github.com/repos/aws/fiat-extension-for-x402",
+   "checked_on": "2026-12-08T01:37:48Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://api.github.com/repos/aws/fiat-extension-for-x402",
+   "sha256": "c15c7c9ca568c047e772fc88739c0d3593008d61ec514e8d40aab363376ac900",
+   "bytes": 13019,
+   "observed": {
+    "description": "AWS Marketplace Agentic Commerce payment schemes for the x402 protocol (TypeScript)",
+    "license": "Apache-2.0",
+    "created_at": "2026-05-12T20:26:58Z",
+    "pushed_at": "2026-12-08T00:08:06Z",
+    "homepage": null,
+    "open_issues_count": 0,
+    "archived": false
+   }
+  },
+  {
+   "id": "aws_fiat_extension_readme",
+   "url": "https://raw.githubusercontent.com/aws/fiat-extension-for-x402/main/README.md",
+   "checked_on": "2026-12-08T01:37:48Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://raw.githubusercontent.com/aws/fiat-extension-for-x402/main/README.md",
+   "sha256": "a5a70adaaba92954d2f75205130f4487bab92b82422a68a04538ab444a6ad90b",
+   "bytes": 24078,
+   "observed": {
+    "first_lines": [
+     "# Fiat Extension for x402 (TypeScript)",
+     "Accept fiat payments for HTTP APIs through the [x402](https://x402.org) protocol with **AWS",
+     "Marketplace Agentic Commerce**.",
+     "This package plugs into the x402 TypeScript SDK (`@x402/core`). It provides the `exact` payment",
+     "scheme for AWS Marketplace Agentic Commerce networks (`aws:*`), for the two roles a seller runs:",
+     "| x402 role                | Class                                   | What it does                                                                                                          |"
+    ]
+   }
+  },
+  {
+   "id": "anthropic_commerce_agents_readme",
+   "url": "https://raw.githubusercontent.com/anthropics/commerce-agents/main/README.md",
+   "checked_on": "2026-12-08T01:37:49Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://raw.githubusercontent.com/anthropics/commerce-agents/main/README.md",
+   "sha256": "98357687d32ff05a6e1c723263196e1de405d7f28c63ee361467f6ba7a2bf2c0",
+   "bytes": 11878,
+   "observed": {
+    "lines": [
+     "This is a reference implementation; it is not maintained and does not accept contributions."
+    ]
+   }
+  },
+  {
+   "id": "last_commit_fewsats__fewsats-mcp",
+   "url": "https://github.com/fewsats/fewsats-mcp/commits.atom",
+   "checked_on": "2026-12-08T01:37:50Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://github.com/fewsats/fewsats-mcp/commits.atom",
+   "sha256": "56edf5070c9a7de1fe9d6b042ad7d01f5f9bbca4e1eca1a4466d13068f1e9074",
+   "bytes": 11816,
+   "observed": {
+    "latest_commit_date": "2025-05-27T10:46:53Z",
+    "title": "Bump version"
+   }
+  },
+  {
+   "id": "last_commit_Fewsats__L402-python",
+   "url": "https://github.com/Fewsats/L402-python/commits.atom",
+   "checked_on": "2026-12-08T01:37:50Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://github.com/Fewsats/L402-python/commits.atom",
+   "sha256": "f1d420f1c740199deeb3d0e4206deead7f3c3deda14c492debe5aaa5754f6064",
+   "bytes": 4635,
+   "observed": {
+    "latest_commit_date": "2025-01-30T21:18:39Z",
+    "title": "updated all nbs"
+   }
+  },
+  {
+   "id": "last_commit_visa__trusted-agent-protocol",
+   "url": "https://github.com/visa/trusted-agent-protocol/commits.atom",
+   "checked_on": "2026-12-08T01:37:51Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://github.com/visa/trusted-agent-protocol/commits.atom",
+   "sha256": "9ed9fbd9dffc4cd044653897c1a59d510e09a11d6abfc4122adaeb523d4b2594",
+   "bytes": 5220,
+   "observed": {
+    "latest_commit_date": "2025-10-28T22:43:43Z",
+    "title": "Merge pull request #3 from visa/tap_hannam_main"
+   }
+  },
+  {
+   "id": "last_commit_Upsonic__awesome-ucp",
+   "url": "https://github.com/Upsonic/awesome-ucp/commits.atom",
+   "checked_on": "2026-12-08T01:37:52Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://github.com/Upsonic/awesome-ucp/commits.atom",
+   "sha256": "b0a002cd64c25b6cee6a6b3a5b63d1a9f892ab11e20a503d7ddb945d2b977ad9",
+   "bytes": 16391,
+   "observed": {
+    "latest_commit_date": "2026-02-06T17:41:53Z",
+    "title": "Merge pull request #11 from Nolpak14/master"
+   }
+  },
+  {
+   "id": "last_commit_damoahdominic__awesome-agentic-commerce",
+   "url": "https://github.com/damoahdominic/awesome-agentic-commerce/commits.atom",
+   "checked_on": "2026-12-08T01:37:52Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://github.com/damoahdominic/awesome-agentic-commerce/commits.atom",
+   "sha256": "532a6d46de2829e088baaa0217c70b062206c1a0901061434e49164a69f08eda",
+   "bytes": 16711,
+   "observed": {
+    "latest_commit_date": "2026-01-22T17:23:50Z",
+    "title": "Add Zinc to ACP-Specific Platforms section"
+   }
+  },
+  {
+   "id": "last_commit_agent-intent__verifiable-intent",
+   "url": "https://github.com/agent-intent/verifiable-intent/commits.atom",
+   "checked_on": "2026-12-08T01:37:53Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://github.com/agent-intent/verifiable-intent/commits.atom",
+   "sha256": "f5238520edfb8f257d51aa780b0479ae266837031e86f0cd8b65d253aee74834",
+   "bytes": 6191,
+   "observed": {
+    "latest_commit_date": "2026-04-20T19:06:41Z",
+    "title": "Merge pull request #23 from agent-intent/fix/field-alignment-v2"
+   }
+  },
+  {
+   "id": "last_commit_ant-intl__AMP",
+   "url": "https://github.com/ant-intl/AMP/commits.atom",
+   "checked_on": "2026-12-08T01:37:54Z",
+   "method": "direct HTTPS GET",
+   "status": 200,
+   "final_url": "https://github.com/ant-intl/AMP/commits.atom",
+   "sha256": "6f3459b606c8fdedcef5887623a1f6a0aba0c5af4e373e8a1b6f86782baa9c7a",
+   "bytes": 14581,
+   "observed": {
+    "latest_commit_date": "2026-09-23T06:32:44Z",
+    "title": "Updated color style for figure 8"
+   }
+  },
+  {
+   "id": "redirect_OrcaQubits__agentic-commerce-claude-plugins",
+   "url": "https://github.com/OrcaQubits/agentic-commerce-claude-plugins",
+   "checked_on": "2026-12-08T01:37:54Z",
+   "method": "direct HTTPS GET, redirects not followed",
+   "status": 301,
+   "final_url": "https://github.com/OrcaQubits/agentic-commerce-claude-plugins",
+   "sha256": null,
+   "bytes": 0,
+   "location": "https://github.com/OrcaQubits/agentic-commerce-skills-plugins",
+   "observed": null
+  },
+  {
+   "id": "redirect_OrcaQubits__agentic-commerce-claude-plugins__tree__main__ucp-agentic-commerce",
+   "url": "https://github.com/OrcaQubits/agentic-commerce-claude-plugins/tree/main/ucp-agentic-commerce",
+   "checked_on": "2026-12-08T01:37:55Z",
+   "method": "direct HTTPS GET, redirects not followed",
+   "status": 301,
+   "final_url": "https://github.com/OrcaQubits/agentic-commerce-claude-plugins/tree/main/ucp-agentic-commerce",
+   "sha256": null,
+   "bytes": 0,
+   "location": "https://github.com/OrcaQubits/agentic-commerce-skills-plugins/tree/main/ucp-agentic-commerce",
+   "observed": null
+  },
+  {
+   "id": "redirect_google__adk-samples",
+   "url": "https://github.com/google/adk-samples",
+   "checked_on": "2026-12-08T01:37:55Z",
+   "method": "direct HTTPS GET, redirects not followed",
+   "status": 301,
+   "final_url": "https://github.com/google/adk-samples",
+   "sha256": null,
+   "bytes": 0,
+   "location": "https://github.com/google/adk-recipes",
+   "observed": null
+  },
+  {
+   "id": "redirect_microsoft__NLWeb",
+   "url": "https://github.com/microsoft/NLWeb",
+   "checked_on": "2026-12-08T01:37:55Z",
+   "method": "direct HTTPS GET, redirects not followed",
+   "status": 301,
+   "final_url": "https://github.com/microsoft/NLWeb",
+   "sha256": null,
+   "bytes": 0,
+   "location": "https://github.com/nlweb-ai/NLWeb",
+   "observed": null
+  },
+  {
+   "id": "openai_wallet_announcement",
+   "url": "https://openai.com/index/introducing-chatgpt-wallet/",
+   "checked_on": "2026-12-07",
+   "method": "fetch tool (returns a summary of the publisher page, not a raw response)",
+   "status": null,
+   "final_url": null,
+   "sha256": null,
+   "stored_copy_timestamp": "2026-12-07T22:27Z",
+   "observed": {
+    "date": "2026-11-13",
+    "partners": "American Express, Chase, Mastercard, Visa",
+    "string_checks": {
+     "Agentic Commerce Protocol / ACP": "not found",
+     "Instant Checkout": "not found",
+     "Universal Commerce Protocol / UCP": "not found",
+     "Web Bot Auth": "found",
+     "WebMCP": "found, as an optional step"
+    },
+    "checkout_location": "not stated explicitly; says tokens work with existing checkout flows"
+   }
+  },
+  {
+   "id": "openai_dots_expansion",
+   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+   "checked_on": "2026-12-07",
+   "method": "fetch tool (returns a summary of the publisher page, not a raw response)",
+   "status": null,
+   "final_url": null,
+   "sha256": null,
+   "stored_copy_timestamp": null,
+   "observed": {
+    "date": "2026-12-02",
+    "wallet_availability": "Plus and Pro users in the US"
+   }
+  },
+  {
+   "id": "openai_commerce_landing",
+   "url": "https://developers.openai.com/commerce",
+   "checked_on": "2026-12-07",
+   "method": "fetch tool (returns a summary of the publisher page, not a raw response)",
+   "status": null,
+   "final_url": null,
+   "sha256": null,
+   "stored_copy_timestamp": "2026-12-06T12:19Z",
+   "observed": {
+    "sidebar": [
+     "overview",
+     "submit-product-feeds",
+     "enable-browser-access",
+     "accept-payments",
+     "build-a-plugin",
+     "integrate-sign-in-with-chatgpt",
+     "create-business-profile"
+    ],
+    "string_checks": {
+     "ACP": "not found",
+     "UCP": "not found"
+    }
+   }
+  },
+  {
+   "id": "openai_partner_playbook_overview",
+   "url": "https://developers.openai.com/commerce/guides/overview",
+   "checked_on": "2026-12-07",
+   "method": "fetch tool (returns a summary of the publisher page, not a raw response)",
+   "status": null,
+   "final_url": null,
+   "sha256": null,
+   "stored_copy_timestamp": "2026-12-07T01:04Z",
+   "observed": {
+    "h1": "Partner Playbook Overview",
+    "string_checks": {
+     "ACP": "not found",
+     "Instant Checkout": "not found",
+     "UCP": "not found",
+     "Web Bot Auth": "not found"
+    }
+   }
+  },
+  {
+   "id": "openai_accept_payments",
+   "url": "https://developers.openai.com/commerce/guides/accept-payments",
+   "checked_on": "2026-12-07",
+   "method": "fetch tool (returns a summary of the publisher page, not a raw response)",
+   "status": null,
+   "final_url": null,
+   "sha256": null,
+   "stored_copy_timestamp": "2026-12-07T19:55Z",
+   "observed": {
+    "summary": "customers pay on the merchant's website; merchant checkout processes payment; merchant receives a network token",
+    "string_checks": {
+     "ACP": "not found",
+     "Shared Payment Tokens": "not found"
+    }
+   }
+  },
+  {
+   "id": "openai_agent_access",
+   "url": "https://developers.openai.com/commerce/agent-access",
+   "checked_on": "2026-12-07",
+   "method": "fetch tool (returns a summary of the publisher page, not a raw response)",
+   "status": null,
+   "final_url": null,
+   "sha256": null,
+   "stored_copy_timestamp": "2026-12-08T00:13Z",
+   "observed": {
+    "web_bot_auth": "named",
+    "standard": "RFC 9421",
+    "signature_agent": "\"https://chatgpt.com\"",
+    "key_directory": "https://chatgpt.com/.well-known/http-message-signatures-directory"
+   }
+  },
+  {
+   "id": "openai_product_feed_schema",
+   "url": "https://developers.openai.com/commerce/specs/file-upload/products",
+   "checked_on": "2026-12-07",
+   "method": "fetch tool (returns a summary of the publisher page, not a raw response)",
+   "status": null,
+   "final_url": null,
+   "sha256": null,
+   "stored_copy_timestamp": "2026-12-07T22:10Z",
+   "observed": {
+    "h1": "Product feed schema",
+    "string_checks": {
+     "ACP": "not found"
+    }
+   }
+  },
+  {
+   "id": "openai_old_link_get_started",
+   "url": "https://developers.openai.com/commerce/guides/get-started/",
+   "checked_on": "2026-12-07",
+   "method": "fetch tool (returns a summary of the publisher page, not a raw response)",
+   "status": null,
+   "final_url": null,
+   "sha256": null,
+   "stored_copy_timestamp": "2026-12-07T08:42Z",
+   "observed": {
+    "served_title": "Submit product feeds",
+    "note": "README label is 'Get Started Guide'. HTTP status not observable through the fetch tool, which follows same-site redirects silently"
+   }
+  },
+  {
+   "id": "openai_old_link_key_concepts",
+   "url": "https://developers.openai.com/commerce/guides/key-concepts/",
+   "checked_on": "2026-12-07",
+   "method": "fetch tool (returns a summary of the publisher page, not a raw response)",
+   "status": null,
+   "final_url": null,
+   "sha256": null,
+   "stored_copy_timestamp": "2026-12-07T19:55Z",
+   "observed": {
+    "served_title": "Accept payments",
+    "note": "README label is 'Key Concepts'"
+   }
+  },
+  {
+   "id": "openai_old_link_production",
+   "url": "https://developers.openai.com/commerce/guides/production/",
+   "checked_on": "2026-12-07",
+   "method": "fetch tool (returns a summary of the publisher page, not a raw response)",
+   "status": null,
+   "final_url": null,
+   "sha256": null,
+   "stored_copy_timestamp": "2026-12-07T19:55Z",
+   "observed": {
+    "served_title": "Accept payments",
+    "note": "README label is 'Production Readiness'"
+   }
+  },
+  {
+   "id": "openai_control_nonexistent_path",
+   "url": "https://developers.openai.com/commerce/guides/this-page-does-not-exist-zzz/",
+   "checked_on": "2026-12-07",
+   "method": "fetch tool (returns a summary of the publisher page, not a raw response)",
+   "status": null,
+   "final_url": null,
+   "sha256": null,
+   "stored_copy_timestamp": null,
+   "observed": {
+    "result": "fetch failed with a client error",
+    "inference": "unknown paths are not served a default guide, so the three old paths are mapped deliberately"
+   }
+  },
+  {
+   "id": "chatgpt_merchants",
+   "url": "https://chatgpt.com/merchants",
+   "checked_on": "2026-12-07",
+   "method": "fetch tool (returns a summary of the publisher page, not a raw response)",
+   "status": null,
+   "final_url": null,
+   "sha256": null,
+   "stored_copy_timestamp": "2026-12-05T11:18Z",
+   "observed": {
+    "title": "Power product discovery in ChatGPT",
+    "acp": "named as the open infrastructure for commerce in ChatGPT",
+    "instant_checkout": "says OpenAI is moving away from a standalone Instant Checkout"
+   }
+  },
+  {
+   "id": "acp_portal",
+   "url": "https://www.agenticcommerce.dev/",
+   "checked_on": "2026-12-07",
+   "method": "fetch tool (returns a summary of the publisher page, not a raw response)",
+   "status": null,
+   "final_url": null,
+   "sha256": null,
+   "stored_copy_timestamp": null,
+   "observed": {
+    "maintainers_named": "Stripe and OpenAI",
+    "spec_version_shown": "none"
+   }
+  },
+  {
+   "id": "shopify_help_selling_on_chatgpt",
+   "url": "https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts/chatgpt",
+   "checked_on": "2026-12-07",
+   "method": "fetch tool (returns a summary of the publisher page, not a raw response)",
+   "status": null,
+   "final_url": null,
+   "sha256": null,
+   "stored_copy_timestamp": "2026-12-07T06:44Z",
+   "observed": {
+    "quote": "using agentic tools, such as Universal Commerce Protocol (UCP) and WebMCP",
+    "string_checks": {
+     "ACP": "not found",
+     "ChatGPT Wallet": "not found",
+     "Shop Pay": "found"
+    },
+    "corroboration": "same sentence appears verbatim in search-result text"
+   }
+  },
+  {
+   "id": "shopify_changelog_agentic_checkout_chatgpt",
+   "url": "https://changelog.shopify.com/posts/manage-whether-ai-agents-can-buy-your-products-for-shoppers-through-chatgpt",
+   "checked_on": "2026-12-07",
+   "method": "fetch tool (returns a summary of the publisher page, not a raw response)",
+   "status": null,
+   "final_url": null,
+   "sha256": null,
+   "stored_copy_timestamp": "2026-12-07T01:53Z",
+   "observed": {
+    "date": "2026-11-23",
+    "protocols_named": "none"
+   }
+  },
+  {
+   "id": "shopify_dev_webmcp_checkout",
+   "url": "https://shopify.dev/changelog/posts/webmcp-support-for-checkout",
+   "checked_on": "2026-12-07",
+   "method": "fetch tool (returns a summary of the publisher page, not a raw response)",
+   "status": null,
+   "final_url": null,
+   "sha256": null,
+   "stored_copy_timestamp": "2026-12-07T06:13Z",
+   "observed": {
+    "date": "2026-09-28",
+    "tools": [
+     "navigate_to_storefront",
+     "get_checkout",
+     "update_checkout",
+     "complete_checkout"
+    ]
+   }
+  },
+  {
+   "id": "shopify_fall_26_edition",
+   "url": "https://www.shopify.com/news/fall-26-edition-merchant",
+   "checked_on": "2026-12-07",
+   "method": "fetch tool (returns a summary of the publisher page, not a raw response)",
+   "status": null,
+   "final_url": null,
+   "sha256": null,
+   "stored_copy_timestamp": "2026-12-07T13:51Z",
+   "observed": {
+    "date": "2026-10-28",
+    "shop_pay_in_agents": [
+     "Muse",
+     "Claude Duet",
+     "Instinct"
+    ],
+    "string_checks": {
+     "UCP": "not found",
+     "WebMCP": "not found",
+     "Poppy": "not found"
+    }
+   }
+  },
+  {
+   "id": "shopify_changelog_chargeback_evidence",
+   "url": "https://changelog.shopify.com/posts/get-more-evidence-for-chargebacks-on-agentic-orders",
+   "checked_on": "2026-12-07",
+   "method": "fetch tool (returns a summary of the publisher page, not a raw response)",
+   "status": null,
+   "final_url": null,
+   "sha256": null,
+   "stored_copy_timestamp": "2026-12-06T05:54Z",
+   "observed": {
+    "date": "2026-11-25",
+    "record_fields": [
+     "spending limit",
+     "payment approval at checkout",
+     "assistant name"
+    ],
+    "protocols_named": "none"
+   }
+  },
+  {
+   "id": "shopify_bfcm_2026",
+   "url": "https://www.shopify.com/news/bfcm-data-2026",
+   "checked_on": "2026-12-07",
+   "method": "fetch tool (returns a summary of the publisher page, not a raw response)",
+   "status": null,
+   "final_url": null,
+   "sha256": null,
+   "stored_copy_timestamp": "2026-12-07T20:53Z",
+   "observed": {
+    "date": "2026-12-01",
+    "sales": "$18.1B, up 24%",
+    "ai_channel_orders": "6.6x",
+    "ai_traffic": "5.8x",
+    "definition_of_ai_channels": "none given"
+   }
+  },
+  {
+   "id": "stripe_agentic_commerce_landing",
+   "url": "https://docs.stripe.com/agentic-commerce",
+   "checked_on": "2026-12-07",
+   "method": "fetch tool (returns a summary of the publisher page, not a raw response)",
+   "status": null,
+   "final_url": null,
+   "sha256": null,
+   "stored_copy_timestamp": null,
+   "method_note": "page markdown returned verbatim",
+   "observed": {
+    "named": [
+     "Link Agent Wallet",
+     "WebMCP",
+     "Shared Payment Tokens",
+     "Catalog feed",
+     "Universal Commerce Protocol",
+     "Machine Payments Protocol",
+     "x402"
+    ],
+    "acp_on_landing_page": "not named"
+   }
+  },
+  {
+   "id": "stripe_acp_page",
+   "url": "https://docs.stripe.com/agentic-commerce/protocols/acp",
+   "checked_on": "2026-12-07",
+   "method": "fetch tool (returns a summary of the publisher page, not a raw response)",
+   "status": null,
+   "final_url": null,
+   "sha256": null,
+   "stored_copy_timestamp": "2026-12-07T01:54Z",
+   "method_note": "page markdown returned verbatim",
+   "observed": {
+    "exists": true,
+    "describes_acp_as": "an open standard created by Stripe, OpenAI, and Meta",
+    "links_spec": "2026-04-17 OpenAPI and JSON Schema"
+   }
+  },
+  {
+   "id": "google_gemini_tasks",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
+   "checked_on": "2026-12-07",
+   "method": "fetch tool (returns a summary of the publisher page, not a raw response)",
+   "status": null,
+   "final_url": null,
+   "sha256": null,
+   "stored_copy_timestamp": "2026-12-07T03:10Z",
+   "observed": {
+    "date": "2026-11-17",
+    "ap2": "says Gemini now uses AP2 to make purchases",
+    "ucp": "described as up next, to be integrated into Gemini",
+    "existing_ucp_checkout": "not mentioned",
+    "ap2_geographic_scope": "not stated"
+   }
+  },
+  {
+   "id": "google_canada_ucp_checkout",
+   "url": "https://blog.google/intl/en-ca/products/explore-get-answers/a-new-way-to-shop-introducing-a-more-intuitive-agentic-shopping-experience-for-consumers-and-retailers-in-canada/",
+   "checked_on": "2026-12-07",
+   "method": "fetch tool (returns a summary of the publisher page, not a raw response)",
+   "status": null,
+   "final_url": null,
+   "sha256": null,
+   "stored_copy_timestamp": null,
+   "method_note": "search-result text only",
+   "observed": {
+    "date": "2026-11-04",
+    "says": "UCP-powered direct checkout rolling out on AI Mode in Search and the Gemini app in Canada"
+   }
+  },
+  {
+   "id": "sierra_releasing_poppy",
+   "url": "https://sierra.ai/blog/releasing-poppy",
+   "checked_on": "2026-12-07",
+   "method": "fetch tool (returns a summary of the publisher page, not a raw response)",
+   "status": null,
+   "final_url": null,
+   "sha256": null,
+   "stored_copy_timestamp": null,
+   "observed": {
+    "date": "2026-11-13",
+    "shopify_claim": "says Shopify turned Poppy on for all of its merchants",
+    "muse_claim": "says Poppy is active for all Muse users",
+    "commerce_extension": "says Shopify co-authored it",
+    "design_partners": "more than 100",
+    "governance": "not found"
+   }
+  },
+  {
+   "id": "visa_agentic_ready_acceptance",
+   "url": "https://investor.visa.com/news/news-details/2026/Visa-Expands-Agentic-Ready-to-Help-Scale-Trusted-AI-Commerce-Globally/default.aspx",
+   "checked_on": "2026-12-07",
+   "method": "fetch tool (returns a summary of the publisher page, not a raw response)",
+   "status": null,
+   "final_url": null,
+   "sha256": null,
+   "stored_copy_timestamp": "2026-12-07T08:42Z",
+   "observed": {
+    "date": "2026-11-17",
+    "participants": "more than 140",
+    "issuers": "175+ across 45 markets",
+    "character": "testing and readiness"
+   }
+  },
+  {
+   "id": "aws_marketplace_x402",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/marketplace-agentic-payments-agentcore/",
+   "checked_on": "2026-12-07",
+   "method": "fetch tool (returns a summary of the publisher page, not a raw response)",
+   "status": null,
+   "final_url": null,
+   "sha256": null,
+   "stored_copy_timestamp": "2026-12-07T22:12Z",
+   "observed": {
+    "date": "2026-11-19",
+    "settlement": "US dollars on the AWS bill; no crypto wallet required",
+    "seller_sdk": "github.com/aws/fiat-extension-for-x402"
+   }
+  },
+  {
+   "id": "aws_agentcore_payments",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-payments-agentic-e-commerce/",
+   "checked_on": "2026-12-07",
+   "method": "fetch tool (returns a summary of the publisher page, not a raw response)",
+   "status": null,
+   "final_url": null,
+   "sha256": null,
+   "stored_copy_timestamp": "2026-12-06T19:00Z",
+   "observed": {
+    "date": "2026-11-29",
+    "providers": [
+     "Stripe",
+     "PayPal",
+     "Amazon Pay"
+    ],
+    "protocols_named": "none"
+   }
+  },
+  {
+   "id": "lf_agent_name_service",
+   "url": "https://www.linuxfoundation.org/press/linux-foundation-welcomes-agent-name-service-to-bring-verifiable-identity-and-discovery-to-ai-agents",
+   "checked_on": "2026-12-07",
+   "method": "fetch tool (returns a summary of the publisher page, not a raw response)",
+   "status": null,
+   "final_url": null,
+   "sha256": null,
+   "stored_copy_timestamp": "2026-12-07T13:58Z",
+   "observed": {
+    "date": "2026-11-10",
+    "hosting": "Linux Foundation project with its own steering committee; AAIF not mentioned"
+   }
+  },
+  {
+   "id": "lf_aaif_four_projects",
+   "url": "https://www.linuxfoundation.org/press/agentic-ai-foundation-announces-four-new-projects-agent-skills-open-responses-openenv-and-opensandbox",
+   "checked_on": "2026-12-07",
+   "method": "fetch tool (returns a summary of the publisher page, not a raw response)",
+   "status": null,
+   "final_url": null,
+   "sha256": null,
+   "stored_copy_timestamp": "2026-12-07T14:09Z",
+   "observed": {
+    "date": "2026-10-22",
+    "hosted_projects": [
+     "A2A",
+     "Agent Router",
+     "agentgateway",
+     "AGENTS.md",
+     "goose",
+     "MCP",
+     "Agent Skills",
+     "Open Responses",
+     "OpenEnv",
+     "OpenSandbox"
+    ],
+    "membership_count": "not found on this page"
+   }
+  },
+  {
+   "id": "lf_x402_executive_director",
+   "url": "https://www.linuxfoundation.org/press/linux-foundation-appoints-michael-hursta-as-executive-director-of-the-x402-foundation",
+   "checked_on": "2026-12-07",
+   "method": "fetch tool (returns a summary of the publisher page, not a raw response)",
+   "status": null,
+   "final_url": null,
+   "sha256": null,
+   "stored_copy_timestamp": null,
+   "observed": {
+    "date": "2026-10-01",
+    "members": "more than 50"
+   }
+  },
+  {
+   "id": "block_joins_x402",
+   "url": "https://block.xyz/inside/block-joins-the-x402-foundation-to-advance-open-agentic-commerce",
+   "checked_on": "2026-12-07",
+   "method": "fetch tool (returns a summary of the publisher page, not a raw response)",
+   "status": null,
+   "final_url": null,
+   "sha256": null,
+   "stored_copy_timestamp": null,
+   "observed": {
+    "date": "2026-09-24",
+    "contribution": "says it contributed Bitcoin Lightning payments to x402",
+    "technical_design": "not described"
+   }
+  },
+  {
+   "id": "x402_members_page",
+   "url": "https://x402.org/members/",
+   "checked_on": "2026-12-07",
+   "method": "fetch tool (returns a summary of the publisher page, not a raw response)",
+   "status": null,
+   "final_url": null,
+   "sha256": null,
+   "stored_copy_timestamp": null,
+   "observed": {
+    "premier": 19,
+    "general": 26,
+    "associate": 14,
+    "premier_added_since_launch": [
+     "PayPal",
+     "Sui"
+    ]
+   }
+  },
+  {
+   "id": "ietf_webbotauth_draft",
+   "url": "https://datatracker.ietf.org/doc/draft-ietf-webbotauth-httpsig-protocol/",
+   "checked_on": "2026-12-07",
+   "method": "fetch tool (returns a summary of the publisher page, not a raw response)",
+   "status": null,
+   "final_url": null,
+   "sha256": null,
+   "stored_copy_timestamp": "2026-12-07T05:14Z",
+   "observed": {
+    "version": "-01",
+    "dated": "2026-10-29",
+    "state": "WG Document",
+    "expires": "2027-05-02"
+   }
+  },
+  {
+   "id": "chrome_webmcp_docs",
+   "url": "https://developer.chrome.com/docs/ai/webmcp",
+   "checked_on": "2026-12-07",
+   "method": "fetch tool (returns a summary of the publisher page, not a raw response)",
+   "status": null,
+   "final_url": null,
+   "sha256": null,
+   "stored_copy_timestamp": "2026-12-07T21:21Z",
+   "observed": {
+    "last_updated": "2026-10-07",
+    "origin_trial": "from Chrome 149",
+    "apis_named": [
+     "Imperative API",
+     "Declarative API"
+    ]
+   }
+  },
+  {
+   "id": "emvco_news_index",
+   "url": "https://www.emvco.com/news-publications/",
+   "checked_on": "2026-12-07",
+   "method": "fetch tool (returns a summary of the publisher page, not a raw response)",
+   "status": null,
+   "final_url": null,
+   "sha256": null,
+   "stored_copy_timestamp": null,
+   "observed": {
+    "latest_agentic_item": "2026-11-10"
+   }
+  },
+  {
+   "id": "mpp_dev",
+   "url": "https://mpp.dev/",
+   "checked_on": "2026-12-07",
+   "method": "fetch tool (returns a summary of the publisher page, not a raw response)",
+   "status": null,
+   "final_url": null,
+   "sha256": null,
+   "stored_copy_timestamp": "2026-12-07T12:24Z",
+   "observed": {
+    "latest_post": "2026-11-11"
+   }
+  },
+  {
+   "id": "ucp_checker_november",
+   "url": "https://ucpchecker.com/blog/state-of-agentic-commerce-november-2026",
+   "checked_on": "2026-12-07",
+   "method": "fetch tool (returns a summary of the publisher page, not a raw response)",
+   "status": null,
+   "final_url": null,
+   "sha256": null,
+   "stored_copy_timestamp": "2026-12-07T10:08Z",
+   "observed": {
+    "date": "2026-11-30",
+    "valid_profiles": "31.8% of about 3.7M live ecommerce sites",
+    "on_v2026-08-25": "98.6%",
+    "top_10k": "4.6%",
+    "turned_away": "4.1%"
+   }
+  },
+  {
+   "id": "adobe_cyber_monday",
+   "url": "https://news.adobe.com/news/2026/12/us-cyber-monday-hits-record",
+   "checked_on": "2026-12-07",
+   "method": "fetch tool (returns a summary of the publisher page, not a raw response)",
+   "status": null,
+   "final_url": null,
+   "sha256": null,
+   "stored_copy_timestamp": "2026-12-07T05:56Z",
+   "observed": {
+    "date": "2026-12-01",
+    "ai_traffic": "up 91% YoY",
+    "conversion": "72% better than non-AI",
+    "measure": "clicks from AI chat services and browsers"
+   }
+  },
+  {
+   "id": "salesforce_cyber_week",
+   "url": "https://www.salesforce.com/news/press-releases/2026/12/03/cyber-week-results-2026/",
+   "checked_on": "2026-12-07",
+   "method": "fetch tool (returns a summary of the publisher page, not a raw response)",
+   "status": null,
+   "final_url": null,
+   "sha256": null,
+   "stored_copy_timestamp": null,
+   "observed": {
+    "date": "2026-12-03",
+    "ai_influenced": "$77.5B of $352.4B",
+    "definition_of_influence": "not given"
+   }
+  },
+  {
+   "id": "forter_agentic_bfcm",
+   "url": "https://ai.forter.com/agentic-bfcm",
+   "checked_on": "2026-12-07",
+   "method": "fetch tool (returns a summary of the publisher page, not a raw response)",
+   "status": null,
+   "final_url": null,
+   "sha256": null,
+   "stored_copy_timestamp": "2026-12-07T06:59Z",
+   "observed": {
+    "page_updated": "2026-12-07",
+    "multiple": "205x peak season 2025",
+    "split_week_of_2026-11-30": "84% store pages, 16% protocol",
+    "earlier_snapshots_in_search_results": "19% and 20% protocol for the weeks of 2026-11-23 and 2026-11-16",
+    "identification": "ChatGPT and Google identified by where the shopper came from",
+    "note": "rolling page; figures change daily"
+   }
+  },
+  {
+   "id": "nydfs_rfi",
+   "url": "https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-Request-for-Information-Regarding-Consumer-Facing-Agentic-AI",
+   "checked_on": "2026-12-07",
+   "method": "fetch tool (returns a summary of the publisher page, not a raw response)",
+   "status": null,
+   "final_url": null,
+   "sha256": null,
+   "stored_copy_timestamp": "2026-12-07T23:46Z",
+   "observed": {
+    "date": "2026-12-03",
+    "questions": 26,
+    "responses_due": "2027-02-16",
+    "type": "request for information"
+   }
+  },
+  {
+   "id": "fca_agentic_ai",
+   "url": "https://www.fca.org.uk/firms/innovation/ai-approach/agentic-ai",
+   "checked_on": "2026-12-07",
+   "method": "fetch tool (returns a summary of the publisher page, not a raw response)",
+   "status": null,
+   "final_url": null,
+   "sha256": null,
+   "stored_copy_timestamp": "2026-12-07T10:14Z",
+   "observed": {
+    "first_published": "2026-11-24",
+    "last_updated": "2026-12-04",
+    "linked": "Personal AI agents: good practice and areas for improvement"
+   }
+  },
+  {
+   "id": "cma_ai_agents_guidance",
+   "url": "https://www.gov.uk/government/publications/complying-with-consumer-law-when-using-ai-agents",
+   "checked_on": "2026-12-07",
+   "method": "fetch tool (returns a summary of the publisher page, not a raw response)",
+   "status": null,
+   "final_url": null,
+   "sha256": null,
+   "stored_copy_timestamp": "2026-12-06T12:29Z",
+   "observed": {
+    "published": "2026-03-09",
+    "last_updated": "2026-10-30",
+    "update_note": "DRCF joint statement on agentic AI published"
+   }
+  },
+  {
+   "id": "ec_product_liability",
+   "url": "https://single-market-economy.ec.europa.eu/single-market/goods/free-movement-sectors/liability-defective-products_en",
+   "checked_on": "2026-12-07",
+   "method": "fetch tool (returns a summary of the publisher page, not a raw response)",
+   "status": null,
+   "final_url": null,
+   "sha256": null,
+   "stored_copy_timestamp": "2026-11-20T02:02Z",
+   "observed": {
+    "applies": "products placed on the market after 8 December 2026",
+    "transposition": "by 9 December 2026",
+    "software_and_ai": "covered"
+   }
+  },
+  {
+   "id": "ec_dfa_news_page",
+   "url": "https://commission.europa.eu/news-and-media/news/making-your-online-experience-fairer-2026-11-11_en",
+   "checked_on": "2026-12-07",
+   "method": "fetch tool (returns a summary of the publisher page, not a raw response)",
+   "status": null,
+   "final_url": null,
+   "sha256": null,
+   "stored_copy_timestamp": "2026-11-14T04:30Z",
+   "observed": {
+    "date": "2026-11-11",
+    "status": "proposal",
+    "ai_agents": "not found on this page"
+   }
+  },
+  {
+   "id": "ec_dfa_press_release",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2407",
+   "checked_on": "2026-12-07",
+   "method": "fetch tool (returns a summary of the publisher page, not a raw response)",
+   "status": null,
+   "final_url": null,
+   "sha256": null,
+   "stored_copy_timestamp": null,
+   "method_note": "not retrieved: 302 to a failover page. Content known only from search-result text",
+   "observed": {
+    "search_result_text": "promises consumers defined rights when an AI agent buys for them (paraphrase)"
+   }
+  },
+  {
+   "id": "hkma_project_sage",
+   "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-4/",
+   "checked_on": "2026-12-07",
+   "method": "fetch tool (returns a summary of the publisher page, not a raw response)",
+   "status": null,
+   "final_url": null,
+   "sha256": null,
+   "stored_copy_timestamp": "2026-12-07T20:34Z",
+   "observed": {
+    "date": "2026-11-02",
+    "protocols_named": "none"
+   }
+  },
+  {
+   "id": "courthouse_news_en_banc",
+   "url": "https://www.courthousenews.com/no-9th-circuit-rehearing-in-amazon-perplexity-case/",
+   "checked_on": "2026-12-07",
+   "method": "fetch tool (returns a summary of the publisher page, not a raw response)",
+   "status": null,
+   "final_url": null,
+   "sha256": null,
+   "stored_copy_timestamp": null,
+   "method_note": "page fetch failed; search-result text only",
+   "observed": {
+    "says": "Ninth Circuit declined rehearing en banc; no judge requested a vote",
+    "date_of_order": "2026-09-10 per two trackers, not per this page"
+   }
+  },
+  {
+   "id": "meta_muse_us",
+   "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+   "checked_on": "2026-12-07",
+   "method": "fetch tool (returns a summary of the publisher page, not a raw response)",
+   "status": null,
+   "final_url": null,
+   "sha256": null,
+   "stored_copy_timestamp": "2026-12-07T19:24Z",
+   "observed": {
+    "published": "2026-09-08",
+    "modified": "2026-11-10",
+    "payment": "Link, built by Stripe; Shop Pay coming soon"
+   }
+  },
+  {
+   "id": "meta_muse_uk",
+   "url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/",
+   "checked_on": "2026-12-07",
+   "method": "fetch tool (returns a summary of the publisher page, not a raw response)",
+   "status": null,
+   "final_url": null,
+   "sha256": null,
+   "stored_copy_timestamp": "2026-12-07T07:54Z",
+   "observed": {
+    "published": "2026-11-24",
+    "payment": "Onelink (Stripe) agent wallet; Shop Pay at supported stores",
+    "poppy_or_ucp": "not found"
+   }
+  },
+  {
+   "id": "walmart_muse",
+   "url": "https://corporate.walmart.com/news/2026/11/black-friday-deals-with-meta-muse",
+   "checked_on": "2026-12-07",
+   "method": "fetch tool (returns a summary of the publisher page, not a raw response)",
+   "status": null,
+   "final_url": null,
+   "sha256": null,
+   "stored_copy_timestamp": "2026-12-03T10:00Z",
+   "observed": {
+    "date": "2026-11-24",
+    "protocols_named": "none"
+   }
+  }
+ ],
+ "review_outcomes": {
+  "confirmed": [
+   "UCP, ACP, AP2, A2A and MCP versions unchanged since 13 November",
+   "ACP: no merge to main since 18 July 2026 (HEAD and most recent merged pull request)",
+   "UCP: open milestones 2027-01-07 and 2027-03-30; ask, feed, food checkout, lodging booking and two shopping extensions exist on main and not at the v2026-08-25 tag",
+   "UCP: announcements of 25 September, 12 November and 13 November; Governing Council minutes of 30 October, 13 November and 4 December",
+   "UCP: official JavaScript SDK, schema validator and meeting-minutes repositories exist; Python SDK v20260825.0.0 published 4 December",
+   "A2A: tag v1.1.0-rc exists with no release object; Rust SDK, CLI and compatibility kit repositories exist",
+   "MCP: next specification targeted for 30 March 2027, read from the blog source",
+   "WebMCP: rendered draft dated 4 December 2026; Tool interface, waitForToolsUntil, exposedTo and fromOrigins present in the source; implementation-status entries for Edge 150, Brave 1.102.2, Meta Ray-Ban Display and the polyfill",
+   "Personal Agent Protocol: 1.0 published 14 November 2026, Apache-2.0, UCP extension present from 0.3",
+   "AP2: mkdocs copyright is Google; documentation says standardisation continues in FIDO working groups; no commit since 29 April 2026",
+   "x402: four schemes and nine extensions in the specification repository; AWS fiat extension repository exists",
+   "Nine GitHub links redirect; last-commit dates for seven listed repositories",
+   "Stripe publishes a dedicated ACP page naming Stripe, OpenAI and Meta"
+  ],
+  "corrected": [
+   "OpenAI guide links: described as returning HTTP success; no status code was observed. They resolve to differently titled guides",
+   "ChatGPT Wallet: checkout on the merchant site is stated by the Accept payments guide, not by the announcement",
+   "Stripe: the inference that Stripe no longer leads with ACP is withdrawn; a dedicated ACP page exists",
+   "Gemini: Google has two statements about UCP in Gemini that differ; the first edition reported only one",
+   "Personal Agent Protocol: the Web Bot Auth operator signature is recommended, not merely optional; version 0.2 is dated 24 October",
+   "CMA guidance: the 30 October update added the DRCF joint statement; it was not shown to be a revision of the guidance",
+   "AAIF: hosted projects are now listed from the press release; the 300-member figure is from a newsletter excerpt",
+   "Meta Muse UK launch upgraded from secondary to direct; the UK page names Onelink where the US page names Link",
+   "Shopify Fall 26 Edition and chargeback changelog upgraded from secondary to direct"
+  ],
+  "qualified": [
+   "ChatGPT completing purchases with UCP and WebMCP rests on Shopify documentation alone; no OpenAI statement was found and a tracker the README lists shows UCP as unsupported by ChatGPT",
+   "OpenAI developer commerce pages not mentioning ACP: six pages, string checks through the fetch tool",
+   "EU Digital Fairness Act and AI agents: press release not retrievable; rests on search-result text and commentary",
+   "Amazon v. Perplexity rehearing denial: source page not retrievable; rests on search-result text and two trackers",
+   "Forter protocol share: rolling page; 16 to 20 percent across snapshots; ChatGPT and Google identified by referral source",
+   "x402 membership counts: read once from the members page through the fetch tool"
+  ],
+  "withdrawn": [
+   "Visa release does not mention EMVCo, FIDO, Web Bot Auth or KYA: an unverified negative, and not needed"
+  ],
+  "new_in_regrounding": [
+   "WebMCP: the draft specification defines only the imperative API; the repository README calls a declarative API future exploration. README line 536 presents declarative form annotations as a current key concept",
+   "OpenAI Agent Access page documents Web Bot Auth with a Signature-Agent value and key directory; a stronger source for README line 603 than the Wallet announcement",
+   "README line 224 lists developers.openai.com/commerce as an ACP official resource; the pages read there do not mention ACP"
+  ],
+  "secondary_only": [
+   "Mastercard agreement with OpenAI, Krungthai pilot, Travelport purchase",
+   "Amazon blocking Muse and reported talks",
+   "Anthropic Claude Duet purchasing",
+   "Stripe Link figures and the New York Times total",
+   "NETS and AMP memorandum",
+   "DRCF letter of 16 November; date of the FCA personal-agent examples",
+   "Count of sites publishing poppy.json",
+   "Certiorari deadline in Amazon v. Perplexity"
+  ],
+  "editorial": [
+   "Adding Personal Agent Protocol as a section",
+   "Moving x402 out of Crypto Payment Rails",
+   "Adding a Cyber Week measured-adoption block",
+   "Adding Agent Name Service",
+   "Platform announcement refreshes"
+  ]
+ }
+}

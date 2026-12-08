@@ -6,7 +6,7 @@ This repository is a **reference point** to official resources. It does not own 
 
 Contributions are welcome — please read [CONTRIBUTING.md](./CONTRIBUTING.md) first. In short: this list indexes protocols, not products built on them, and corrections are the most valuable contribution you can make.
 
-Protocol versions and selected status claims were checked on **November 13, 2026**. See the [curation audit](./RESEARCH-2026-11-13.md) for sources and verification limits; dated announcements describe availability at publication, not necessarily current deployment support.
+Protocol versions were rechecked on **December 7, 2026**; other status claims were last checked on November 13, 2026 unless a section gives a later date. See the [December audit](./RESEARCH-2026-12-07.md) and the [November audit](./RESEARCH-2026-11-13.md) for sources and verification limits; dated announcements describe availability at publication, not necessarily current deployment support.
 
 ## Contents
 
@@ -153,7 +153,7 @@ The [UCP Checker August 2026 report](https://ucpchecker.com/blog/state-of-agenti
 
 ### 🔌 Tools & Plugins
 
-- [UCP Claude Code Plugin](https://github.com/OrcaQubits/agentic-commerce-claude-plugins/tree/main/ucp-agentic-commerce) - Claude Code plugin for UCP development
+- [UCP Claude Code Plugin](https://github.com/OrcaQubits/agentic-commerce-skills-plugins/tree/main/ucp-agentic-commerce) - Claude Code plugin for UCP development
 
 ### 🏪 Google Merchant Integration
 
@@ -194,7 +194,7 @@ The [UCP Checker August 2026 report](https://ucpchecker.com/blog/state-of-agenti
 > Open standard for programmatic commerce between AI agents and businesses
 
 **Maintainers:** OpenAI, Stripe, Meta — per the [lead maintainer file](https://raw.githubusercontent.com/agentic-commerce-protocol/agentic-commerce-protocol/7fdd78df677a94dce04c770644b0fbbb1401272b/MAINTAINERS.md); the upstream README still names only OpenAI and Stripe
-**Latest published snapshot:** `2026-04-17` (beta; cart, feed, orders, authentication, MCP compatibility) — [spec directory](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol/tree/main/spec) checked November 13, 2026; proposed work also sits in `unreleased/`
+**Latest published snapshot:** `2026-04-17` (beta; cart, feed, orders, authentication, MCP compatibility) — [spec directory](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol/tree/main/spec) checked December 7, 2026; proposed work also sits in `unreleased/`
 **Status:** Beta, Apache 2.0, date-based versioning
 
 ### What is ACP?
@@ -208,12 +208,14 @@ ACP defines interfaces for agent-assisted commerce, including checkout, product 
 
 **Why it matters:** Delegated payment tokens reduce the agent's exposure to raw card credentials. Tokenization alone does not establish an integration's PCI compliance; responsibilities depend on the payment flow and systems involved.
 
-### 📌 Current Status (November 13, 2026)
+### 📌 Current Status (December 7, 2026)
 
 Keep published specifications, repository work, and platform product availability separate:
 
 - **Latest published snapshot remains `2026-04-17`.** Dated spec directories are `2025-09-29`, `2025-12-12`, `2026-01-16`, `2026-01-30`, `2026-04-17`. Proposed work is staged in `unreleased/`.
 - **OpenAI changed the checkout experience.** Its [March 24 announcement](https://openai.com/index/powering-product-discovery-in-chatgpt/) describes expanding ACP for product discovery and connecting users to merchant-owned checkout. It does not quantify Instant Checkout sales or establish that ACP is now discovery-only.
+- **ChatGPT Wallet is a separate payment path.** OpenAI's [November 13 announcement](https://openai.com/index/introducing-chatgpt-wallet/) describes agents paying with card-network tokens that work with existing checkout flows, first for US Pro subscribers and, from [December 2](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/), US Plus. The announcement does not present Wallet as an ACP feature.
+- **No merge to `main` since July 18, 2026.** The repository head is still the revision pinned above. Proposals remain open and were updated in late November; an unmerged queue is not a statement about the protocol's future.
 - **Meta integration is separately documented.** [Stripe's Facebook checkout announcement](https://stripe.com/newsroom/news/checkout-for-facebook) describes that integration; it does not establish that every Meta shopping surface uses ACP.
 - ⚠️ **Naming collision to watch:** the widely-cited "2026-07-28" release is the **MCP** specification, *not* ACP. Several secondary sources conflate the two.
 
@@ -221,12 +223,13 @@ Keep published specifications, repository work, and platform product availabilit
 
 - [Agentic Commerce Portal](https://www.agenticcommerce.dev/) - Main hub
 - [ACP GitHub](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol) - Draft spec and examples
-- [OpenAI Commerce Docs](https://developers.openai.com/commerce/) - OpenAI documentation
+- [OpenAI Commerce Partner Playbook](https://developers.openai.com/commerce/) - OpenAI's merchant documentation for commerce in ChatGPT; the pages read on December 7, 2026 do not reference ACP
 - [Stripe Agentic Commerce Documentation](https://docs.stripe.com/agentic-commerce) - Stripe's integration overview across supported protocols
+- [Stripe ACP Documentation](https://docs.stripe.com/agentic-commerce/protocols/acp) - Stripe's ACP page, naming Stripe, OpenAI, and Meta as creators and linking the `2026-04-17` specifications
 
 ### 🔌 Tools & Plugins
 
-- [ACP Claude Code Plugin](https://github.com/OrcaQubits/agentic-commerce-claude-plugins/tree/main/acp-agentic-commerce) - Claude Code plugin for ACP development
+- [ACP Claude Code Plugin](https://github.com/OrcaQubits/agentic-commerce-skills-plugins/tree/main/acp-agentic-commerce) - Claude Code plugin for ACP development
 
 ### 📋 Specifications
 
@@ -246,10 +249,14 @@ All OpenAPI specs below are from the latest published snapshot, `2026-04-17`; th
 
 ### 🛍️ For Merchants
 
-- [Get Started Guide](https://developers.openai.com/commerce/guides/get-started/) - Implementation guide
-- [Key Concepts](https://developers.openai.com/commerce/guides/key-concepts/) - Core concepts
-- [Production Readiness](https://developers.openai.com/commerce/guides/production/) - Production deployment
-- [ChatGPT Merchant Program](https://chatgpt.com/merchants) - Join ChatGPT marketplace
+> OpenAI reorganized its merchant guides into a Commerce Partner Playbook. As read on December 7, 2026, the playbook pages do not reference ACP; they are listed here because this section linked their predecessors.
+
+- [Partner Playbook Overview](https://developers.openai.com/commerce/guides/overview) - OpenAI's merchant steps for commerce in ChatGPT
+- [Submit Product Feeds](https://developers.openai.com/commerce/guides/submit-product-feeds) - Product feed submission for discovery
+- [Accept Payments](https://developers.openai.com/commerce/guides/accept-payments) - Accepting ChatGPT Wallet payments in an existing checkout
+- [Agent Access](https://developers.openai.com/commerce/agent-access) - Allowing ChatGPT's cloud browser, with Web Bot Auth verification details
+- [Product Feed Schema](https://developers.openai.com/commerce/specs/file-upload/products) - Feed schema reference
+- [ChatGPT Merchant Program](https://chatgpt.com/merchants) - Product-feed application for discovery in ChatGPT; names ACP and states the move away from standalone Instant Checkout
 
 ### 📰 Announcements
 
@@ -301,7 +308,7 @@ AP2 introduces **Mandates**: cryptographically signed, tamper-evident records of
 
 ### 🔌 Tools & Plugins
 
-- [AP2 Claude Code Plugin](https://github.com/OrcaQubits/agentic-commerce-claude-plugins/tree/main/ap2-agentic-payments) - Claude Code plugin for AP2 development
+- [AP2 Claude Code Plugin](https://github.com/OrcaQubits/agentic-commerce-skills-plugins/tree/main/ap2-agentic-payments) - Claude Code plugin for AP2 development
 
 ### 📚 Key Topics
 
@@ -369,7 +376,7 @@ MPP is an open, HTTP-native standard for autonomous agent micropayments. A serve
 
 ### 🔌 Tools & Plugins
 
-- [MPP Claude Code Plugin](https://github.com/OrcaQubits/agentic-commerce-claude-plugins/tree/main/stripe-mpp) - Claude Code plugin for MPP development
+- [MPP Claude Code Plugin](https://github.com/OrcaQubits/agentic-commerce-skills-plugins/tree/main/stripe-mpp) - Claude Code plugin for MPP development
 
 ### 📰 Announcements
 
@@ -456,7 +463,7 @@ Think of it as the "common language" that lets a travel planning agent talk to a
 
 ### 🔌 Tools & Plugins
 
-- [A2A Claude Code Plugin](https://github.com/OrcaQubits/agentic-commerce-claude-plugins/tree/main/a2a-multi-agent) - Claude Code plugin for A2A development
+- [A2A Claude Code Plugin](https://github.com/OrcaQubits/agentic-commerce-skills-plugins/tree/main/a2a-multi-agent) - Claude Code plugin for A2A development
 
 ### 🐍 Official SDKs
 
@@ -524,7 +531,7 @@ MCP lets agents invoke commerce tools through a common interface. UCP supports R
 **Venue:** W3C Web Machine Learning Community Group (incubation — **not** a W3C Standard or on the Standards Track)
 **Authors:** Google and Microsoft engineers
 **API surface:** `document.modelContext`
-**Spec:** [Draft Community Group Report, November 12, 2026](https://webmachinelearning.github.io/webmcp/) — checked November 13, 2026
+**Spec:** [Draft Community Group Report, December 4, 2026](https://webmachinelearning.github.io/webmcp/) — checked December 7, 2026
 **Vendor positions:** Mozilla **neutral**; WebKit/Safari **oppose** — see [Vendor Positions](#-vendor-positions-authoritative) before building on this
 
 ### What is WebMCP?
@@ -533,7 +540,7 @@ WebMCP lets a web page register tools that an AI agent running in the browser ca
 
 **Key Concepts:**
 - **Tool registration** — pages register tools via the page-level model context API
-- **Declarative form annotations** — existing forms can be surfaced to agents with markup rather than script
+- **Declarative form annotations** *(not in the draft specification)* — Chrome documents a declarative API for surfacing existing forms with markup; the specification repository treats it as future exploration in a [separate explainer](https://github.com/webmachinelearning/webmcp/blob/main/declarative-api-explainer.md)
 - **Human-in-the-loop** — tools can require explicit user interaction before executing, which matters for anything that spends money
 - **Browser session auth** — tools run in the user's already-authenticated session
 
@@ -562,7 +569,9 @@ Discussion is ongoing and the spec authors have signalled willingness to converg
 
 **Metadata discrepancy:** checked November 13, the [ChromeStatus API](https://chromestatus.com/api/v0/features/5117755740913664) still says `Proposed` and `origintrial: false` in its summary, but detailed trial stage `5111811472621568` records an origin trial beginning at milestone 149. The detailed record supports Chrome's documentation; the summary flags are inconsistent. An origin trial is not general availability.
 
-The spec repository's [implementation-status.md](https://github.com/webmachinelearning/webmcp/blob/main/implementation-status.md) separately reports Edge, Brave, and ChatGPT Desktop support. Treat these as repository-reported claims and verify the particular vendor's support before relying on them. Standards positions above describe design assessments, not promises of browser implementation.
+The spec repository's [implementation-status.md](https://github.com/webmachinelearning/webmcp/blob/main/implementation-status.md) records, as checked December 7, 2026: an origin trial live in Edge 150; support in Brave's Leo as of Brave 1.102.2, with an expected release of January 5, 2027; ChatGPT Desktop; and Meta Ray-Ban Display web apps listed as forthcoming and off by default. It also points to a [`@w3c/webmcp-polyfill`](https://www.npmjs.com/package/@w3c/webmcp-polyfill) package for registering and testing tools where the API is not native. Treat these as repository-reported claims and verify the particular vendor's support before relying on them. Standards positions above describe design assessments, not promises of browser implementation.
+
+**Commerce implementations:** Shopify documented WebMCP tools for reading, updating, and completing checkout in the buyer's session on September 28, 2026, with completion only after buyer confirmation ([changelog](https://shopify.dev/changelog/posts/webmcp-support-for-checkout)). UCP has an open draft pull request for a WebMCP transport binding ([#1073](https://github.com/Universal-Commerce-Protocol/ucp/pull/1073)), assigned to its `2027-01-07` milestone and not merged.
 
 ### ⚠️ Other Caveats
 
@@ -581,7 +590,7 @@ The spec repository's [implementation-status.md](https://github.com/webmachinele
 
 ### 🔌 Tools & Plugins
 
-- [WebMCP Claude Code Plugin](https://github.com/OrcaQubits/agentic-commerce-claude-plugins/tree/main/webmcp-browser-agents) - Claude Code plugin for WebMCP development
+- [WebMCP Claude Code Plugin](https://github.com/OrcaQubits/agentic-commerce-skills-plugins/tree/main/webmcp-browser-agents) - Claude Code plugin for WebMCP development
 
 <br>
 
@@ -861,7 +870,7 @@ Speaks UCP, ACP, AP2, and Meta's AI checkout. Strategic partners include America
 
 ## Tools & Plugins
 
-- [Agentic Commerce Claude Plugins](https://github.com/OrcaQubits/agentic-commerce-claude-plugins) - Claude Code plugins for agentic commerce protocol development (UCP, ACP, AP2, MPP, A2A, WebMCP, NLWeb)
+- [Agentic Commerce Claude Plugins](https://github.com/OrcaQubits/agentic-commerce-skills-plugins) - Claude Code plugins for agentic commerce protocol development (UCP, ACP, AP2, MPP, A2A, WebMCP, NLWeb)
 
 <br>
 
@@ -878,7 +887,7 @@ Speaks UCP, ACP, AP2, and Meta's AI checkout. Strategic partners include America
 
 - [Agent Development Kit (ADK)](https://google.github.io/adk-docs/) - Google's agent framework
 - [ADK Python](https://github.com/google/adk-python) - ADK Python SDK
-- [ADK Samples](https://github.com/google/adk-samples) - ADK sample code
+- [ADK Samples](https://github.com/google/adk-recipes) - ADK sample code
 - [Awesome ADK Agents](https://github.com/Sri-Krishna-V/awesome-adk-agents) - Curated ADK examples
 
 <br>
@@ -887,7 +896,7 @@ Speaks UCP, ACP, AP2, and Meta's AI checkout. Strategic partners include America
 
 > MCP and WebMCP now have dedicated sections above — see [MCP](#mcp---model-context-protocol) and [WebMCP](#webmcp---browser-native-agent-tools).
 
-- [NLWeb](https://github.com/microsoft/NLWeb) - Microsoft-originated framework for making any website agent-ready via Schema.org + MCP
+- [NLWeb](https://github.com/nlweb-ai/NLWeb) - Microsoft-originated framework for making any website agent-ready via Schema.org + MCP
 - [AGENTS.md](https://agents.md/) - Convention for giving coding agents project context; an AAIF founding project
 - [OAuth 2.0](https://oauth.net/2/) - Authorization framework used by UCP identity linking
 - [HTTP Message Signatures (RFC 9421)](https://www.rfc-editor.org/rfc/rfc9421.html) - Signature scheme underlying Visa TAP and Web Bot Auth
