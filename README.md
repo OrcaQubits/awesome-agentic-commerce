@@ -6,7 +6,7 @@ This repository is a **reference point** to official resources. It does not own 
 
 Contributions are welcome — please read [CONTRIBUTING.md](./CONTRIBUTING.md) first. In short: this list indexes protocols, not products built on them, and corrections are the most valuable contribution you can make.
 
-Protocol versions and status claims were rechecked on **December 22, 2026**, and every link was requested directly that day. See the [December 7 audit](./RESEARCH-2026-12-07.md) and the [November audit](./RESEARCH-2026-11-13.md) for earlier sources and verification limits; dated announcements describe availability at publication, not necessarily current deployment support.
+Protocol versions and status claims were rechecked on **December 22, 2026**, and every link was requested directly that day. Dated announcements describe availability at publication, not necessarily current deployment support.
 
 ## Contents
 

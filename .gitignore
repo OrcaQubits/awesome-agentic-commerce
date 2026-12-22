@@ -71,3 +71,6 @@ temp/
 
 # Claude Code
 .claude/
+
+# Audit research files (not published)
+RESEARCH-*
